@@ -1,5 +1,5 @@
 # Data Integrity Review Digest
-**Generated:** 2026-11-28 23:00:39 PHT
+**Generated:** 2026-11-29 11:00:39 PHT
 **Agent:** Data Integrity (Scheduled automated run)
 
 ## 1. Passed
@@ -27,6 +27,7 @@
 - **C3**: Owner approval of final PA copy (Owner: owner, Status: done (approved 2026-11-25, post after FL window))
 - **U3**: Zenodo DOI: owner enables GitHub integration, then release v1.0.0-data-2024 (Owner: owner -> builder, Status: needs-owner)
 - **U6**: Decide named contact for academic outreach (A public / B collaborator / C anonymous) (Owner: owner, Status: needs-owner)
+- **D3**: iPhone: private Cloudflare Pages "donorclass-ops" behind Access (Owner: owner -> builder, Status: needs-owner (Access setup + approval))
 
 ## 4. Waiting on Claude
 - None
