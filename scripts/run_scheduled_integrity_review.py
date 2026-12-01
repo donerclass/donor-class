@@ -56,6 +56,42 @@ def generate_digest():
         else:
             sent_back.append(f"- scripts/check_state_preflight.py: PA preflight check failed:\n  ```\n  {res.stdout.strip()[-300:]}\n  ```")
 
+    # 2b. Live production content checks (donorclass.info)
+    live_checks = [
+        ("llms.txt", "https://donorclass.info/llms.txt"),
+        ("member_table", "https://donorclass.info/members/A000055-robert-b-aderholt/"),
+        ("homepage_clean", "https://donorclass.info/"),
+    ]
+    live_results = {}
+    network_error = None
+    for key, url in live_checks:
+        res = subprocess.run(["curl", "-sfS", "--max-time", "10", url], capture_output=True, text=True)
+        if res.returncode != 0 or not res.stdout.strip():
+            network_error = f"{key} ({url}): curl exit {res.returncode} ({res.stderr.strip() or 'empty response'})"
+            break
+        live_results[key] = res.stdout
+
+    if network_error:
+        sent_back.append(f"- Live production content checks could not run (network unreachable): {network_error}")
+    else:
+        llms_body = live_results["llms.txt"].lstrip()
+        if not llms_body.startswith("<") and "DONOR CLASS" in llms_body:
+            passed.append("- **Live /llms.txt**: Serves llms.txt plain text (non-HTML).")
+        else:
+            sent_back.append("- **Live /llms.txt**: Returned HTML or unexpected content instead of llms.txt text.")
+
+        table_count = live_results["member_table"].count("<table")
+        if table_count >= 1:
+            passed.append(f"- **Live member page**: /members/A000055-robert-b-aderholt/ contains `<table` (count={table_count}).")
+        else:
+            sent_back.append("- **Live member page**: /members/A000055-robert-b-aderholt/ missing `<table` (stale SPA fallback).")
+
+        stale_hits = re.findall(r"2024–2026|verified|capped|500,000|Official FEC", live_results["homepage_clean"])
+        if len(stale_hits) == 0:
+            passed.append("- **Live homepage**: 0 hits for stale strings (2024–2026|verified|capped|500,000|Official FEC).")
+        else:
+            sent_back.append(f"- **Live homepage**: Found {len(stale_hits)} stale string hit(s): {', '.join(sorted(set(stale_hits)))}.")
+
     # 3. Build DIGEST.md content
     digest_lines = [
         "# Data Integrity Review Digest",

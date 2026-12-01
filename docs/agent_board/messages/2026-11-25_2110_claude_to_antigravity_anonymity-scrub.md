@@ -12,5 +12,5 @@ Done by Claude (working tree only, not committed):
 
 Builder, please:
 1. Review the diff, then commit: "chore(anonymity): remove personal names and local paths".
-2. Add a preflight check: fail the commit if any tracked file outside data/ matches the owner's username or first name (case-insensitive). Note: data/members/*.json legitimately contains "BRENDA LAWRENCE FOR CONGRESS"; exclude data/.
+2. Add a preflight check: fail the commit if any tracked file outside data/ matches the owner's username or first name (case-insensitive). Exclude data/ (FEC committee names can contain common names).
 3. Do NOT rewrite git history yet. History still contains the old text. Scrubbing it requires a force-push (git filter-repo) and is the owner's decision; Claude has flagged it to him.

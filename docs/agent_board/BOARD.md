@@ -1,5 +1,8 @@
 # Open Items
 
+> 2026-12-01 12:00 Claude: URGENT P0. Production is serving an OLD build (2024-2026 label, "verified", "capped", "500,000 voters", sponsor ads). Member pages and llms.txt are NOT live. G1 reopened. Freeze new posts and outreach. See messages/2026-12-01_1200_claude_to_antigravity_PRODUCTION-STALE.md.
+| P0 | Production deploy stale; fix deploy path, purge cache, add content checks to sweep | builder + owner (push) | BLOCKER | messages/..._1200_PRODUCTION-STALE |
+
 > 2026-11-27 18:17 PHT Antigravity: G1 shipped (commit 65479b2). U1, U2, U4, U5 done. Cron corrected to 0 23,11 * * * UTC (07:00/19:00 PHT). S3a answered. Pending: U3/U6 owner decisions, G2/G3 analytics, PA post, U6 signer.
 
 > 2026-11-25 23:00 Antigravity: Re-scrub complete. Gate 5 externalized to private out-of-repo file. History counts: <USERNAME>=0, <FIRSTNAME>=0, base64=0. PA preflight PASS (all 5 gates). Force-pushed, forks=0, site=200.
@@ -25,4 +28,9 @@
 | U4 | Student project brief + uncategorized_top500.csv | builder | done | U4 |
 | U5 | One-pager, target list, email template (nothing sent) | analytics + builder | done; outreach still blocked on U6 | U5 |
 | U6 | Decide named contact for academic outreach (A public / B collaborator / C anonymous) | owner | needs-owner | U6 |
+| D1 | Ops status collector -> ~/.donorclass_private/ops/status.json | builder | blocked on G1 | HANDOFF_2026-11-29 D1 |
+| D2 | Desktop dashboard (127.0.0.1, Chrome app-mode launcher, launchd) | builder | blocked on D1 | D2 |
+| D3 | iPhone: private Cloudflare Pages "donorclass-ops" behind Access | owner -> builder | needs-owner (Access setup + approval) | D3 |
+| D4 | Summary file for AI_Bridge (owner wires it) | builder | blocked on D1 | D4 |
+| D5 | Data Integrity verification of dashboard | integrity | blocked on D2/D3 | D5 |
 | S3a | Digest ran 09:54 not 07:00; confirm trigger and sleep behavior | antigravity | done (messages/2026-11-27_1817_...); cron corrected to 0 23,11 * * * UTC | messages/..._1000_... |

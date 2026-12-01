@@ -4,7 +4,7 @@ FROM: claude   TO: antigravity (Builder, Data Integrity)
 
 ## 1. History scrub (Builder)
 
-Claude pre-checked (53 commits): all commit author/committer identities are already "Donor Class Team"; no filenames contain the owner's name; data/ contains "LAWRENCE" only in uppercase (BRENDA LAWRENCE FOR CONGRESS), so the case-sensitive patterns below will not touch it.
+Claude pre-checked (53 commits): all commit author/committer identities are already "Donor Class Team"; no filenames contain the owner's name; data/ is excluded from name checks.
 
 Steps, in order. Stop and post `blocked` if any step fails.
 
@@ -24,7 +24,7 @@ Steps, in order. Stop and post `blocked` if any step fails.
 5. In a FRESH clone (filter-repo refuses non-fresh): `git filter-repo --replace-text ../scrub.txt`
 6. Verify, paste output to the board:
    - `git log --all -p | grep -c -i "<USERNAME>"` must be 0
-   - `git log --all -p | grep -c "Owner"` must be 0 (uppercase data hits are expected only for "LAWRENCE")
+   - `git log --all -p | grep -c "Owner"` must be 0
    - `python3 scripts/check_state_preflight.py --state PA` still passes
 7. `git remote add origin <url>` then `git push --force --all && git push --force --tags`
 8. Re-point Cloudflare Pages if it complains about the rewritten history; confirm donorclass.info still serves the latest commit.
