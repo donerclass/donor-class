@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 12000.0,
     "pharma": 88500.0,
-    "finance": 389000.0,
-    "energy": 24931.0,
+    "finance": 365000.0,
+    "energy": 9500.0,
     "tech": 23500.0,
     "foreign_policy": 13895.0,
     "labor": 165600.0,
-    "uncategorized": 510761.0
+    "uncategorized": 550192.0
   },
   "pacs": [
     {
@@ -36,8 +36,8 @@
     {
       "id": "C00409730",
       "name": "NEW DEMOCRAT COALITION ACTION FUND",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10431.0,
       "transactions": 6,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202308159596557743",
@@ -126,8 +126,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202306209582231251",
@@ -257,7 +257,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 10000.0,
       "transactions": 5,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202401319607870199",
@@ -366,8 +366,8 @@
     {
       "id": "C00000901",
       "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 9000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202407199661292923",
@@ -896,8 +896,8 @@
     {
       "id": "C00399196",
       "name": "BUILDING RELATIONSHIPS IN DIVERSE GEOGRAPHIC ENVIRONMENTS PAC",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 5000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202311079598964148",
@@ -1056,8 +1056,8 @@
     {
       "id": "C00580068",
       "name": "PROGRESSIVE TURNOUT PROJECT",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 5000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202407079652672477",
@@ -1567,7 +1567,7 @@
       "id": "C00441949",
       "name": "JSTREETPAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 2895.0,
       "transactions": 6,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202404199633532927",
@@ -3147,7 +3147,7 @@
       "id": "C00710848",
       "name": "DMFI PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410159687812983",

@@ -14,13 +14,13 @@
   "ie_oppose_total": 0.0,
   "sector_totals": {
     "defense": 18000.0,
-    "pharma": 187000.0,
-    "finance": 184000.0,
-    "energy": 75500.0,
+    "pharma": 185000.0,
+    "finance": 161500.0,
+    "energy": 70500.0,
     "tech": 42500.0,
     "foreign_policy": 5110.0,
     "labor": 38500.0,
-    "uncategorized": 475358.0
+    "uncategorized": 504858.0
   },
   "pacs": [
     {
@@ -136,8 +136,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202308189596693045",
@@ -276,8 +276,8 @@
     {
       "id": "C00000901",
       "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202402159619781101",
@@ -766,8 +766,8 @@
     {
       "id": "C00358663",
       "name": "AMERICAN RESORT DEVELOPMENT ASSOCIATION RESORT OWNERS COALITION PAC (ARDA-ROC PAC)",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 5000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202407179661195008",
@@ -837,7 +837,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 5000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189698670484",
@@ -1526,8 +1526,8 @@
     {
       "id": "C00325332",
       "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2500.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202408159666195909",
@@ -2066,8 +2066,8 @@
     {
       "id": "C00445023",
       "name": "GUTHRIE FOR CONGRESS",
-      "sector": "pharma",
-      "sector_name": "Big Pharma & Health",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202501319749126898",
@@ -3037,7 +3037,7 @@
       "id": "C00345132",
       "name": "REPUBLICAN JEWISH COALITION-POLITICAL ACTION COMMITTEE (RJC-PAC)",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 110.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410209699275142",

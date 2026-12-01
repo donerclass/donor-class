@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 36000.0,
     "pharma": 17000.0,
-    "finance": 38000.0,
+    "finance": 16000.0,
     "energy": 17000.0,
     "tech": 14000.0,
     "foreign_policy": 3000.0,
     "labor": 197000.0,
-    "uncategorized": 223100.0
+    "uncategorized": 245100.0
   },
   "pacs": [
     {
@@ -156,8 +156,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202311209599252800",
@@ -176,8 +176,8 @@
     {
       "id": "C00743435",
       "name": "FAIRBANKS MORSE, LLC POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 8500.0,
       "transactions": 4,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202307209583862764",
@@ -596,8 +596,8 @@
     {
       "id": "C00000901",
       "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 3500.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202312159599482018",
@@ -657,7 +657,7 @@
       "id": "C00441949",
       "name": "JSTREETPAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 3000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202312209599693997",

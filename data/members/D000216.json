@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 105500.0,
     "pharma": 71500.0,
-    "finance": 51500.0,
+    "finance": 40500.0,
     "energy": 13500.0,
     "tech": 29740.0,
     "foreign_policy": 5620.0,
     "labor": 226000.0,
-    "uncategorized": 352302.0
+    "uncategorized": 363302.0
   },
   "pacs": [
     {
@@ -426,8 +426,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 7000.0,
       "transactions": 4,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202310199598523553",
@@ -947,7 +947,7 @@
       "id": "C00441949",
       "name": "JSTREETPAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 3120.0,
       "transactions": 7,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202309209597161173",
@@ -1177,7 +1177,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 2500.0,
       "transactions": 6,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202311209599244992",
@@ -1276,8 +1276,8 @@
     {
       "id": "C00325332",
       "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2500.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202404119627525905",
@@ -1576,8 +1576,8 @@
     {
       "id": "C00743435",
       "name": "FAIRBANKS MORSE, LLC POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 1500.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202307209583862764",
@@ -2116,8 +2116,8 @@
     {
       "id": "C00013961",
       "name": "SHEET METAL & AIR CONDITIONING CONTRACTORS' NATIONAL ASSOC., INC. POLITICAL ACTION COMMITTEE",
-      "sector": "labor",
-      "sector_name": "Labor Unions",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 0.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202412029720131948",

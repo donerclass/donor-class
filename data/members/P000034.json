@@ -16,19 +16,19 @@
   "sector_totals": {
     "defense": 34000.0,
     "pharma": 361000.0,
-    "finance": 139000.0,
+    "finance": 121500.0,
     "energy": 163000.0,
-    "tech": 169000.0,
+    "tech": 166500.0,
     "foreign_policy": 43200.0,
     "labor": 187500.0,
-    "uncategorized": 971000.0
+    "uncategorized": 991000.0
   },
   "pacs": [
     {
       "id": "C00247403",
       "name": "NORPAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 33200.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202404049627464950",
@@ -97,8 +97,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 4,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202303159579202938",
@@ -868,7 +868,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 10000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202408209666626632",
@@ -1987,8 +1987,8 @@
     {
       "id": "C00435735",
       "name": "TELEVISAUNIVISION, INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 5000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189698674193",
@@ -3077,8 +3077,8 @@
     {
       "id": "C00325332",
       "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2500.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202407159653460663",
@@ -3207,8 +3207,8 @@
     {
       "id": "C00306175",
       "name": "LYONDELL CHEMICAL COMPANY PAC",
-      "sector": "tech",
-      "sector_name": "Big Tech & Telecom",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2500.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410239710171095",

@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 27500.0,
     "pharma": 93000.0,
-    "finance": 82500.0,
+    "finance": 71500.0,
     "energy": 55000.0,
     "tech": 65000.0,
     "foreign_policy": 4625.0,
     "labor": 180500.0,
-    "uncategorized": 463512.0
+    "uncategorized": 474512.0
   },
   "pacs": [
     {
@@ -336,8 +336,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 8000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202311209599252810",
@@ -857,7 +857,7 @@
       "id": "C00441949",
       "name": "JSTREETPAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 4625.0,
       "transactions": 5,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202308239596771402",
@@ -1126,8 +1126,8 @@
     {
       "id": "C00325332",
       "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 3000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202303179579314119",

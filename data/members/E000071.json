@@ -14,13 +14,13 @@
   "ie_oppose_total": 0.0,
   "sector_totals": {
     "defense": 81000.0,
-    "pharma": 26500.0,
-    "finance": 51000.0,
+    "pharma": 25500.0,
+    "finance": 37500.0,
     "energy": 45500.0,
-    "tech": 34000.0,
+    "tech": 32000.0,
     "foreign_policy": 10025.0,
     "labor": 67000.0,
-    "uncategorized": 399425.0
+    "uncategorized": 415925.0
   },
   "pacs": [
     {
@@ -76,8 +76,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202305169581524592",
@@ -137,7 +137,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 10000.0,
       "transactions": 4,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202310209598698839",
@@ -1056,8 +1056,8 @@
     {
       "id": "C00000901",
       "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2500.0,
       "transactions": 4,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202403209622525652",
@@ -1266,8 +1266,8 @@
     {
       "id": "C00306175",
       "name": "LYONDELL CHEMICAL COMPANY PAC",
-      "sector": "tech",
-      "sector_name": "Big Tech & Telecom",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202307279584071293",
@@ -1646,8 +1646,8 @@
     {
       "id": "C00415026",
       "name": "AMERICAN FUELS AND PETROCHEMICAL MANUFACTURERS ASSOCIATION POLITICAL ACTION COMMITTEE (AFPMPAC)",
-      "sector": "pharma",
-      "sector_name": "Big Pharma & Health",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202401199600120994",
@@ -1846,8 +1846,8 @@
     {
       "id": "C00010421",
       "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189698648260",
@@ -1997,7 +1997,7 @@
       "id": "C00345132",
       "name": "REPUBLICAN JEWISH COALITION-POLITICAL ACTION COMMITTEE (RJC-PAC)",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 25.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410209699275059",

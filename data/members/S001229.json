@@ -14,13 +14,13 @@
   "ie_oppose_total": 42.0,
   "sector_totals": {
     "defense": 3000.0,
-    "pharma": 12000.0,
-    "finance": 13500.0,
+    "pharma": 11000.0,
+    "finance": 6000.0,
     "energy": 3000.0,
     "tech": 5500.0,
     "foreign_policy": 5000.0,
     "labor": 5000.0,
-    "uncategorized": 123000.0
+    "uncategorized": 131500.0
   },
   "pacs": [
     {
@@ -66,8 +66,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 5000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202409199675532129",
@@ -137,7 +137,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 5000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202412059720969207",
@@ -266,8 +266,8 @@
     {
       "id": "C00000901",
       "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2500.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410249710209795",
@@ -716,8 +716,8 @@
     {
       "id": "C00445023",
       "name": "GUTHRIE FOR CONGRESS",
-      "sector": "pharma",
-      "sector_name": "Big Pharma & Health",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202501319749126905",

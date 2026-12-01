@@ -16,11 +16,11 @@
     "defense": 12500.0,
     "pharma": 55000.0,
     "finance": 185500.0,
-    "energy": 29500.0,
+    "energy": 24500.0,
     "tech": 25000.0,
     "foreign_policy": 1000.0,
     "labor": 6500.0,
-    "uncategorized": 747805.0
+    "uncategorized": 752805.0
   },
   "pacs": [
     {
@@ -866,8 +866,8 @@
     {
       "id": "C00034272",
       "name": "NATIONAL CHICKEN COUNCIL POLITICAL ACTION COMMITTEE (FKA) NATIONAL BROILER COUNCIL PAC",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 5000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410119684870715",
@@ -2847,7 +2847,7 @@
       "id": "C00247403",
       "name": "NORPAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202501039740054106",

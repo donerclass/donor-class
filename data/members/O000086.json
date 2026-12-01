@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 23000.0,
     "pharma": 13000.0,
-    "finance": 52000.0,
-    "energy": 18500.0,
+    "finance": 27000.0,
+    "energy": 15500.0,
     "tech": 4000.0,
     "foreign_policy": 5000.0,
     "labor": 26200.0,
-    "uncategorized": 239706.0
+    "uncategorized": 267706.0
   },
   "pacs": [
     {
@@ -36,8 +36,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202304209581144274",
@@ -76,8 +76,8 @@
     {
       "id": "C00000901",
       "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202311179599147096",
@@ -216,8 +216,8 @@
     {
       "id": "C00010421",
       "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 5000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202405209646208528",
@@ -287,7 +287,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 5000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202406209652027285",
@@ -516,8 +516,8 @@
     {
       "id": "C00332031",
       "name": "INDEPENDENT ELECTRICAL CONTRACTORS INC PAC (IEC PRIDE PAC)",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 3000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202401319607809877",

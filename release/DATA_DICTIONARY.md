@@ -44,14 +44,14 @@ The eight sectors are defined in `sector_map.csv`. Each committee (`cmte_id`) is
 
 | Sector | Column | Description |
 |--------|--------|-------------|
-| Defense | `sector_defense` | Defense contractors, military industry, veterans PACs |
-| Pharma/Health | `sector_pharma` | Pharmaceutical manufacturers, health insurance, medical associations |
-| Finance | `sector_finance` | Banks, investment firms, insurance companies, real estate |
-| Energy | `sector_energy` | Oil, gas, coal, utilities, renewable energy |
-| Tech | `sector_tech` | Software, hardware, telecommunications, internet platforms |
-| Foreign Policy | `sector_foreign_policy` | Foreign-affiliated advocacy, international business councils |
-| Labor | `sector_labor` | Trade unions, labor federations, workers' associations |
-| Uncategorized | `sector_uncategorized` | Committees not yet classified into a named sector |
+| Defense & Aerospace | `sector_defense` | Defense contractors, military industry, aerospace PACs |
+| Big Pharma & Health | `sector_pharma` | Pharmaceutical manufacturers, health insurance, medical associations |
+| Wall St & Finance | `sector_finance` | Banks, investment firms, insurance companies, financial services |
+| Fossil Fuels & Energy | `sector_energy` | Oil, gas, coal, utilities, energy companies |
+| Big Tech & Telecom | `sector_tech` | Software, hardware, telecommunications, internet platforms |
+| Pro-Israel & Foreign Policy PACs | `sector_foreign_policy` | Pro-Israel and foreign policy advocacy committees |
+| Labor Unions | `sector_labor` | Trade unions, labor federations, workers' associations |
+| Uncategorized Committees | `sector_uncategorized` | Committees not yet classified into a named sector |
 
 Sector totals sum to `direct_contributions_total`. They do not overlap.
 

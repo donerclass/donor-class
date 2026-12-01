@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 10500.0,
     "pharma": 63500.0,
-    "finance": 85000.0,
-    "energy": 71000.0,
+    "finance": 73000.0,
+    "energy": 69000.0,
     "tech": 38500.0,
     "foreign_policy": 10018.0,
-    "labor": 92000.0,
-    "uncategorized": 412606.0
+    "labor": 87500.0,
+    "uncategorized": 431106.0
   },
   "pacs": [
     {
@@ -287,7 +287,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 10000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202405209648577046",
@@ -316,8 +316,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 8000.0,
       "transactions": 4,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202307179583776140",
@@ -606,8 +606,8 @@
     {
       "id": "C00013961",
       "name": "SHEET METAL & AIR CONDITIONING CONTRACTORS' NATIONAL ASSOC., INC. POLITICAL ACTION COMMITTEE",
-      "sector": "labor",
-      "sector_name": "Labor Unions",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 4500.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202407149653216564",
@@ -746,8 +746,8 @@
     {
       "id": "C00000901",
       "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 4000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202312159599482019",
@@ -1336,8 +1336,8 @@
     {
       "id": "C00034272",
       "name": "NATIONAL CHICKEN COUNCIL POLITICAL ACTION COMMITTEE (FKA) NATIONAL BROILER COUNCIL PAC",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202401109600021867",
@@ -2307,7 +2307,7 @@
       "id": "C00345132",
       "name": "REPUBLICAN JEWISH COALITION-POLITICAL ACTION COMMITTEE (RJC-PAC)",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 18.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202412059731560197",

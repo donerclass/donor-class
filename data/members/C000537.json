@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 53000.0,
     "pharma": 87500.0,
-    "finance": 256500.0,
+    "finance": 243500.0,
     "energy": 108900.0,
-    "tech": 112500.0,
+    "tech": 110000.0,
     "foreign_policy": 6500.0,
     "labor": 232983.0,
-    "uncategorized": 558500.0
+    "uncategorized": 574000.0
   },
   "pacs": [
     {
@@ -516,8 +516,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202311209599252822",
@@ -647,7 +647,7 @@
       "id": "C00441949",
       "name": "JSTREETPAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 8500.0,
       "transactions": 4,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202308239596771408",
@@ -826,8 +826,8 @@
     {
       "id": "C00325332",
       "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 6000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202307109582471208",
@@ -1796,8 +1796,8 @@
     {
       "id": "C00525071",
       "name": "COMMERCIAL METALS COMPANY PAC (CMC PAC)",
-      "sector": "tech",
-      "sector_name": "Big Tech & Telecom",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2500.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202307279584065653",
@@ -3127,7 +3127,7 @@
       "id": "C00710848",
       "name": "DMFI PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202407159659771037",
@@ -3316,8 +3316,8 @@
     {
       "id": "C00000901",
       "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": -3000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202303209579429365",
@@ -3327,7 +3327,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": -3000.0,
       "transactions": 19,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202308189596690935",

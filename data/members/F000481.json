@@ -16,11 +16,11 @@
     "defense": 1000.0,
     "pharma": 9500.0,
     "finance": 37000.0,
-    "energy": 13000.0,
+    "energy": 0.0,
     "tech": 3500.0,
     "foreign_policy": 16000.0,
     "labor": 112000.0,
-    "uncategorized": 432094.0
+    "uncategorized": 445094.0
   },
   "pacs": [
     {
@@ -117,7 +117,7 @@
       "id": "C00195024",
       "name": "MARYLAND ASSOCIATION FOR CONCERNED CITIZENS POLITICAL ACTION COMMITTEE",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 10000.0,
       "transactions": 4,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202412019720087092",
@@ -296,8 +296,8 @@
     {
       "id": "C00409730",
       "name": "NEW DEMOCRAT COALITION ACTION FUND",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 5000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202406179649033911",
@@ -326,8 +326,8 @@
     {
       "id": "C00399196",
       "name": "BUILDING RELATIONSHIPS IN DIVERSE GEOGRAPHIC ENVIRONMENTS PAC",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 5000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202407199661399477",
@@ -617,7 +617,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 5000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202503039754018659",
@@ -776,8 +776,8 @@
     {
       "id": "C00494112",
       "name": "BEEPAC (BUILDING ECONOMIC EMPOWERMENT PAC)",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 3000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202407199661304696",
@@ -1747,7 +1747,7 @@
       "id": "C00710848",
       "name": "DMFI PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410159687812985",

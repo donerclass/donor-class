@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 4000.0,
     "pharma": 57500.0,
-    "finance": 67500.0,
-    "energy": 11000.0,
+    "finance": 57500.0,
+    "energy": 7500.0,
     "tech": 42500.0,
     "foreign_policy": 10750.0,
     "labor": 114500.0,
-    "uncategorized": 345673.0
+    "uncategorized": 359173.0
   },
   "pacs": [
     {
@@ -116,8 +116,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202311209599252804",
@@ -177,7 +177,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 9750.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202310209598698696",
@@ -846,8 +846,8 @@
     {
       "id": "C00399196",
       "name": "BUILDING RELATIONSHIPS IN DIVERSE GEOGRAPHIC ENVIRONMENTS PAC",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2500.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202401319619375536",
@@ -1906,8 +1906,8 @@
     {
       "id": "C00494112",
       "name": "BEEPAC (BUILDING ECONOMIC EMPOWERMENT PAC)",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202405169646026787",
@@ -1977,7 +1977,7 @@
       "id": "C00710848",
       "name": "DMFI PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202407159659771038",

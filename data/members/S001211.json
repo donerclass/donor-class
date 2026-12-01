@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 38500.0,
     "pharma": 29000.0,
-    "finance": 69000.0,
-    "energy": 13500.0,
-    "tech": 47000.0,
+    "finance": 48000.0,
+    "energy": 7500.0,
+    "tech": 39500.0,
     "foreign_policy": 13000.0,
     "labor": 189000.0,
-    "uncategorized": 407133.0
+    "uncategorized": 441633.0
   },
   "pacs": [
     {
@@ -76,8 +76,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202304209581144246",
@@ -186,8 +186,8 @@
     {
       "id": "C00043463",
       "name": "MANUFACTURED HOUSING INSTITUTE PAC",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202307279584067529",
@@ -197,7 +197,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 10000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202309209597187790",
@@ -396,8 +396,8 @@
     {
       "id": "C00525071",
       "name": "COMMERCIAL METALS COMPANY PAC (CMC PAC)",
-      "sector": "tech",
-      "sector_name": "Big Tech & Telecom",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 7500.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202407059652567616",
@@ -466,8 +466,8 @@
     {
       "id": "C00409730",
       "name": "NEW DEMOCRAT COALITION ACTION FUND",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 6000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202308159596557814",
@@ -987,7 +987,7 @@
       "id": "C00710848",
       "name": "DMFI PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 3000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202407159659771049",
@@ -1916,8 +1916,8 @@
     {
       "id": "C00118208",
       "name": "AMERICAN ROAD & TRANSPORTATION BUILDERS ASSOCIATION PAC",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189698690463",

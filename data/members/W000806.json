@@ -16,12 +16,12 @@
   "sector_totals": {
     "defense": 16000.0,
     "pharma": 7500.0,
-    "finance": 16000.0,
-    "energy": 23500.0,
+    "finance": 5000.0,
+    "energy": 13500.0,
     "tech": 7000.0,
     "foreign_policy": 12500.0,
     "labor": 28500.0,
-    "uncategorized": 254631.0
+    "uncategorized": 275631.0
   },
   "pacs": [
     {
@@ -37,8 +37,8 @@
     {
       "id": "C00358663",
       "name": "AMERICAN RESORT DEVELOPMENT ASSOCIATION RESORT OWNERS COALITION PAC (ARDA-ROC PAC)",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202307199583845309",
@@ -68,7 +68,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 10000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202402209619844985",
@@ -77,8 +77,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202406189649218823",
@@ -558,7 +558,7 @@
       "id": "C00127811",
       "name": "U.S. ISRAEL PAC  (USI PAC)",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 2500.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202404149627647272",
@@ -1167,8 +1167,8 @@
     {
       "id": "C00010421",
       "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202407199661322406",

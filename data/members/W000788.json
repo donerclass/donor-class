@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 6000.0,
     "pharma": 13000.0,
-    "finance": 185500.0,
+    "finance": 175500.0,
     "energy": 10000.0,
     "tech": 38500.0,
     "foreign_policy": 10000.0,
     "labor": 101500.0,
-    "uncategorized": 214450.0
+    "uncategorized": 224450.0
   },
   "pacs": [
     {
@@ -46,8 +46,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202305169581524587",
@@ -137,7 +137,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 10000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202312209599643937",

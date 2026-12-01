@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 49000.0,
     "pharma": 52500.0,
-    "finance": 25500.0,
+    "finance": 12500.0,
     "energy": 52500.0,
-    "tech": 7500.0,
+    "tech": 5000.0,
     "foreign_policy": -1500.0,
     "labor": 23500.0,
-    "uncategorized": 345172.0
+    "uncategorized": 360672.0
   },
   "pacs": [
     {
@@ -216,8 +216,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 6000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202310199598523575",
@@ -486,8 +486,8 @@
     {
       "id": "C00000901",
       "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 4500.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202402159619781096",
@@ -756,8 +756,8 @@
     {
       "id": "C00306175",
       "name": "LYONDELL CHEMICAL COMPANY PAC",
-      "sector": "tech",
-      "sector_name": "Big Tech & Telecom",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2500.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202409119675417714",
@@ -776,8 +776,8 @@
     {
       "id": "C00010421",
       "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2500.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189698648258",
@@ -1747,7 +1747,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": -1500.0,
       "transactions": 28,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202311209599245175",

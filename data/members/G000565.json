@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 0.0,
     "pharma": 2500.0,
-    "finance": 7000.0,
+    "finance": 0.0,
     "energy": 0.0,
     "tech": 0.0,
     "foreign_policy": 0.0,
     "labor": 0.0,
-    "uncategorized": 18006.0
+    "uncategorized": 25006.0
   },
   "pacs": [
     {
@@ -36,8 +36,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 6000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202408199666429286",
@@ -106,8 +106,8 @@
     {
       "id": "C00010421",
       "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189698648260",

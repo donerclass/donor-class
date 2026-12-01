@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 2000.0,
     "pharma": 2500.0,
-    "finance": 11500.0,
-    "energy": 12000.0,
+    "finance": 1000.0,
+    "energy": 0.0,
     "tech": 0.0,
     "foreign_policy": 1000.0,
     "labor": 144500.0,
-    "uncategorized": 565094.0
+    "uncategorized": 587594.0
   },
   "pacs": [
     {
@@ -76,8 +76,8 @@
     {
       "id": "C00580068",
       "name": "PROGRESSIVE TURNOUT PROJECT",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10500.0,
       "transactions": 13,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202403199622514900",
@@ -86,8 +86,8 @@
     {
       "id": "C00409730",
       "name": "NEW DEMOCRAT COALITION ACTION FUND",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 4,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202305189581547697",
@@ -1046,8 +1046,8 @@
     {
       "id": "C00494112",
       "name": "BEEPAC (BUILDING ECONOMIC EMPOWERMENT PAC)",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202405169646026771",
@@ -1667,7 +1667,7 @@
       "id": "C00710848",
       "name": "DMFI PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410159687812989",

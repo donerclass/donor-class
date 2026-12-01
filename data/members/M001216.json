@@ -15,19 +15,19 @@
   "sector_totals": {
     "defense": 28500.0,
     "pharma": 5000.0,
-    "finance": 31500.0,
+    "finance": 20500.0,
     "energy": 7000.0,
     "tech": 9500.0,
     "foreign_policy": 1000.0,
     "labor": 4000.0,
-    "uncategorized": 170750.0
+    "uncategorized": 181750.0
   },
   "pacs": [
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 4,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202306209582231257",
@@ -926,8 +926,8 @@
     {
       "id": "C00010421",
       "name": "ASSOCIATED BUILDERS AND CONTRACTORS, INC. POLITICAL ACTION COMMITTEE (ABC PAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189698648256",
@@ -1007,7 +1007,7 @@
       "id": "C00127811",
       "name": "U.S. ISRAEL PAC  (USI PAC)",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202412059736851236",

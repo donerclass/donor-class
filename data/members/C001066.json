@@ -16,12 +16,12 @@
   "sector_totals": {
     "defense": 23500.0,
     "pharma": 95000.0,
-    "finance": 62000.0,
+    "finance": 51000.0,
     "energy": 8500.0,
     "tech": 69680.0,
     "foreign_policy": -1500.0,
     "labor": 103500.0,
-    "uncategorized": 262357.0
+    "uncategorized": 273357.0
   },
   "pacs": [
     {
@@ -167,8 +167,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 4,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202312209599611230",
@@ -1657,8 +1657,8 @@
     {
       "id": "C00435735",
       "name": "TELEVISAUNIVISION, INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189698674181",
@@ -1858,7 +1858,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": -1500.0,
       "transactions": 25,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202308189596690799",

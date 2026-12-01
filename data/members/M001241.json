@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 6822.0,
     "pharma": 7500.0,
-    "finance": 6000.0,
+    "finance": 0.0,
     "energy": 0.0,
     "tech": 0.0,
     "foreign_policy": 2000.0,
     "labor": 173500.0,
-    "uncategorized": 410721.0
+    "uncategorized": 416721.0
   },
   "pacs": [
     {
@@ -256,8 +256,8 @@
     {
       "id": "C00580068",
       "name": "PROGRESSIVE TURNOUT PROJECT",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 6000.0,
       "transactions": 14,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410249710381326",
@@ -1077,7 +1077,7 @@
       "id": "C00710848",
       "name": "DMFI PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 2000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410159687812986",

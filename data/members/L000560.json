@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 112500.0,
     "pharma": 11500.0,
-    "finance": 53000.0,
+    "finance": 33500.0,
     "energy": 103500.0,
     "tech": 38000.0,
     "foreign_policy": 10000.0,
     "labor": 249000.0,
-    "uncategorized": 869250.0
+    "uncategorized": 888750.0
   },
   "pacs": [
     {
@@ -326,8 +326,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 4,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202306209582231279",
@@ -687,7 +687,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 10000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202407199661389266",
@@ -696,8 +696,8 @@
     {
       "id": "C00118208",
       "name": "AMERICAN ROAD & TRANSPORTATION BUILDERS ASSOCIATION PAC",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 9500.0,
       "transactions": 4,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202304199581051550",

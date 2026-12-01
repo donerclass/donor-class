@@ -77,7 +77,7 @@
         "@type": "Dataset",
         "@id": "https://donorclass.info/#dataset",
         "name": "U.S. Congressional PAC & Lobbying Capital Flow Dataset (2024 FEC Cycle)",
-        "description": "Official nonpartisan campaign finance dataset mapping itemized corporate, defense, pharma, Wall Street, energy, tech, foreign policy, and labor PAC receipts across 539 federal lawmakers in all 50 states.",
+        "description": "Nonpartisan campaign finance dataset mapping itemized corporate, defense, pharma, Wall Street, energy, tech, foreign policy, and labor PAC receipts across 539 federal lawmakers in all 50 states.",
         "url": "https://donorclass.info/",
         "license": "https://creativecommons.org/publicdomain/zero/1.0/",
         "isAccessibleForFree": true,
@@ -111,7 +111,7 @@
   }
   </script>
 
-  <!-- Google AdSense Official Script -->
+  <!-- Google AdSense Script (inactive while monetization parked) -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6657813406289371" crossorigin="anonymous"></script>
 
   <!-- Google Fonts: Oswald (Display) & Source Sans 3 (Body) -->
@@ -126,7 +126,7 @@
   <!-- Verified Primary-Source Banner -->
   <aside class="maintenance-notice-bar" role="alert" style="background: #064e3b; border-bottom: 2px solid #10b981; padding: 12px 20px; color: #f8fafc; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; text-align: center; font-size: 0.88rem; line-height: 1.5; z-index: 9999; position: relative;">
     <strong style="color: #6ee7b7; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; margin-right: 6px;">Built from FEC Public Records:</strong>
-    All figures on this platform are computed directly from official Federal Election Commission bulk transaction records (pas2, cm, cn, ccl). Zero modeled, estimated, or randomized numbers. Every dollar is checkable against primary FEC filings with direct scanned image links. Data through December 31, 2024.
+    All figures on this platform are computed directly from official Federal Election Commission bulk transaction records (pas2, cm, cn, ccl). Zero modeled, estimated, or randomized numbers. Every dollar is checkable against primary FEC filings with links to FEC committee filings. Data through December 31, 2024.
   </aside>
   <!-- Top Navigation Header -->
   <header class="app-header">
@@ -233,7 +233,7 @@
       <div class="stat-card">
         <span class="stat-label">Active Sitting Congress</span>
         <span class="stat-value" id="stat-sector-total">$0</span>
-        <span class="stat-sub" id="stat-sector-name">All 7 Major Donor Sectors</span>
+        <span class="stat-sub" id="stat-sector-name">All 8 Donor Sectors (incl. Uncategorized)</span>
       </div>
       <div class="stat-card">
         <span class="stat-label">Incumbents Funded</span>
@@ -670,8 +670,8 @@
               Click a state on the interactive map or type a lawmaker's name in the search bar. This opens the <strong>Delegation Inspector</strong> drawer with:
             </p>
             <ul class="step-list">
-              <li>Itemized PAC receipts across all 7 tracked sectors.</li>
-              <li>Direct candidate committee contributions vs. conduit PACs vs. independent Super PAC ad buys.</li>
+              <li>Itemized PAC receipts across all 8 tracked sectors (including Uncategorized).</li>
+              <li>Direct candidate committee contributions vs. independent Super PAC ad buys.</li>
               <li>Bipartisan Democratic vs. Republican funding splits.</li>
             </ul>
           </div>
@@ -704,7 +704,7 @@
           <details class="faq-item" open>
             <summary class="faq-question">Where does this data come from?</summary>
             <div class="faq-answer">
-              All figures on this platform are computed directly from official Federal Election Commission (FEC) bulk data files for the 2024 election cycle (2023–2024, through filings of December 31, 2024; files: pas2, cm, cn, ccl). Direct campaign contributions are itemized committee disbursements to candidates (FEC transaction types 24K and 24Z), net of refunds. Outside spending reflects independent expenditures advocating (24E) or opposing (24A) candidates and is strictly tracked separately. Conduit individual pass-through contributions (such as ActBlue and WinRed individual donations) are excluded to ensure figures reflect exclusively organizational political committee (PAC) funds.
+              All figures on this platform are computed directly from official Federal Election Commission (FEC) bulk data files for the 2024 election cycle (2023–2024, through filings of December 31, 2024; files: pas2, cm, cn, ccl). Direct campaign contributions are itemized committee disbursements to candidates (FEC transaction types 24K and 24Z), net of refunds. Outside spending reflects independent expenditures advocating (24E) or opposing (24A) candidates and is strictly tracked separately. Individual pass-through donations (such as ActBlue and WinRed individual donations) are excluded to ensure figures reflect exclusively organizational political committee (PAC) funds.
             </div>
           </details>
 
@@ -732,7 +732,7 @@
           <details class="faq-item">
             <summary class="faq-question">Is DONOR CLASS partisan or funded by a political party?</summary>
             <div class="faq-answer">
-              100% nonpartisan and independent. The platform is not affiliated with, sponsored by, or aligned with any political party, candidate, or corporate PAC. The tracking formulas apply identically to Democrats, Republicans, and Independents alike.
+              100% nonpartisan and independent. The platform is not affiliated with, funded by, or aligned with any political party, candidate, or corporate PAC. The tracking formulas apply identically to Democrats, Republicans, and Independents alike.
             </div>
           </details>
 
@@ -746,7 +746,7 @@
           <details class="faq-item">
             <summary class="faq-question">How do I look up my specific representative or senator?</summary>
             <div class="faq-answer">
-              Type your representative's last name (e.g. 'Jeffries', 'Schumer', 'McCaul', 'Khanna') into the search box in the header or directory. The table instantly filters and displays their itemized direct PAC, conduit, and outside spending totals.
+              Type your representative's last name (e.g. 'Jeffries', 'Schumer', 'McCaul', 'Khanna') into the search box in the header or directory. The table instantly filters and displays their itemized direct PAC and outside spending totals.
             </div>
           </details>
 
@@ -779,7 +779,7 @@
     <div class="modal-body">
       <p><strong>Donor Class</strong> is an open-source, non-partisan civic research tool illuminating how corporate, labor, and leadership PACs fund both chambers of the U.S. Congress.</p>
 
-      <h4 style="font-family: var(--font-display); text-transform: uppercase; color: var(--text-primary); margin-top: 0.5rem;">Official Data Source</h4>
+      <h4 style="font-family: var(--font-display); text-transform: uppercase; color: var(--text-primary); margin-top: 0.5rem;">FEC Bulk Data Source</h4>
       <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.45;">
         All figures are computed directly from official Federal Election Commission (FEC) bulk data for the <strong>2024 Election Cycle (2023–2024)</strong>, covering filings through December 31, 2024 (source files: <code>pas2</code>, <code>cm</code>, <code>cn</code>, <code>ccl</code>, <code>weball24</code>). Zero modeled or randomized figures.
       </p>
@@ -787,13 +787,13 @@
       <h4 style="font-family: var(--font-display); text-transform: uppercase; color: var(--text-primary); margin-top: 0.5rem;">What We Count</h4>
       <ul style="padding-left: 1.25rem; font-size: 0.82rem; color: var(--text-secondary); display: flex; flex-direction: column; gap: 0.35rem;">
         <li><strong>Direct PAC Contributions:</strong> Contributions from multicandidate PACs and political committees directly to a member's campaign (FEC transaction types <code>24K</code> and <code>24Z</code>), net of refunds.</li>
-        <li><strong>Joint Fundraising Committees:</strong> For members who raise funds through major joint committees (e.g. Scalise Leadership Fund, McCormick Victory Committee, Team Elise), headline figures represent PAC money designated to the member across both the campaign committee and its joint fundraising vehicles, with direct campaign receipts itemized as a separate breakdown.</li>
+        <li><strong>Reconciliation Variances:</strong> For members whose FEC summary differs by more than 10%, the difference and its likely reason are listed in our reconciliation audit.</li>
         <li><strong>Outside Super PAC Spending:</strong> Independent expenditures by outside groups supporting (<code>24E</code>) or opposing (<code>24A</code>) a candidate. Outside spending is not money the member received and is never added to direct campaign contributions.</li>
       </ul>
 
       <h4 style="font-family: var(--font-display); text-transform: uppercase; color: var(--text-primary); margin-top: 0.5rem;">Reconciliation &amp; Verification</h4>
       <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.45;">
-        <strong>433 of 517 members match the FEC's own summary within 10%; every larger difference is documented with its reason</strong> in our public <a href="docs/RECONCILIATION_AUDIT_2024.md" target="_blank" style="color: var(--accent-active); text-decoration: underline;">reconciliation audit</a>. Every member profile links directly to the scanned FEC filings behind each number. Our full data pipeline and sources are open source at <a href="https://github.com/donerclass/donor-class" target="_blank" rel="noopener noreferrer" style="color: var(--accent-active); text-decoration: underline;">github.com/donerclass/donor-class</a>.
+        <strong>433 of 517 members match the FEC's own summary within 10%; every larger difference is documented with its reason</strong> in our public <a href="docs/RECONCILIATION_AUDIT_2024.md" target="_blank" style="color: var(--accent-active); text-decoration: underline;">reconciliation audit</a>. Every member profile links directly to the FEC committee filings behind each number. Our full data pipeline and sources are open source at <a href="https://github.com/donerclass/donor-class" target="_blank" rel="noopener noreferrer" style="color: var(--accent-active); text-decoration: underline;">github.com/donerclass/donor-class</a>.
       </p>
 
       <h4 style="font-family: var(--font-display); text-transform: uppercase; color: var(--text-primary); margin-top: 0.5rem;">Sector Classifications</h4>
@@ -817,7 +817,7 @@
         <span class="badge-collab">Civic Partnerships &amp; Input</span>
         <h3 class="collab-title">Have a Suggestion, Story Lead, or Want to Collaborate?</h3>
         <p class="collab-text">
-          Whether you are a creator, veteran, journalist, researcher, or voter, we welcome data inquiries, feature suggestions, research collaborations, and sponsorship proposals.
+          Whether you are a creator, veteran, journalist, researcher, or voter, we welcome data inquiries, feature suggestions, and research collaborations.
         </p>
       </div>
       <div class="collab-cta-group">
@@ -854,7 +854,6 @@
             <option value="Feature Suggestion / Data Request">Feature Suggestion / Data Request</option>
             <option value="Media / Press / Podcast Inquiry">Media / Press / Podcast Inquiry</option>
             <option value="Data Verification / Story Lead">Data Verification / Story Lead</option>
-            <option value="Sponsorship / Advertising">Sponsorship / Advertising</option>
             <option value="General Feedback">General Feedback</option>
           </select>
         </div>
@@ -889,12 +888,9 @@
   <footer class="app-footer">
     <div class="footer-inner">
       <div><strong>DONOR CLASS</strong> — Tracking Political Action Committee &amp; Industry Lobby Contributions</div>
-      <div>100% Client-Side Architecture • Official Federal Election Commission (FEC) Data Pipeline</div>
+      <div>100% Client-Side Architecture • Federal Election Commission (FEC) Public Bulk Data</div>
       <div style="font-size: 0.72rem; color: var(--text-muted); margin-top: 0.35rem;">
         Nonpartisan public civic data tool. All data sourced from public FEC disclosures pursuant to 52 U.S.C. § 30101 et seq. No political endorsement, foreign affiliation, or partisan stance is implied.
-      </div>
-      <div style="margin-top: 0.5rem;">
-        <span style="color: var(--text-secondary);">Interested in advertising or sponsoring this public data tool?</span> Contact: <a href="mailto:advertise@donorclass.info" style="color: var(--accent-active); text-decoration: none;">advertise@donorclass.info</a>
       </div>
       <div style="font-size: 0.75rem; margin-top: 0.65rem; display: flex; justify-content: center; gap: 1rem; align-items: center;">
         <a href="privacy.html" style="color: var(--text-muted); text-decoration: none;">Privacy Policy &amp; Ad Disclosures</a>

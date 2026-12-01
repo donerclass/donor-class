@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 13500.0,
     "pharma": 12000.0,
-    "finance": 10000.0,
+    "finance": 8000.0,
     "energy": 1000.0,
     "tech": 7500.0,
     "foreign_policy": 0.0,
     "labor": 22500.0,
-    "uncategorized": 147587.0
+    "uncategorized": 149587.0
   },
   "pacs": [
     {
@@ -476,8 +476,8 @@
     {
       "id": "C00435735",
       "name": "TELEVISAUNIVISION, INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189698674180",

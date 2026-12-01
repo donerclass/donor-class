@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 9000.0,
     "pharma": 20000.0,
-    "finance": 42000.0,
+    "finance": 32000.0,
     "energy": 28500.0,
     "tech": 15000.0,
     "foreign_policy": 0.0,
     "labor": 186000.0,
-    "uncategorized": 137823.0
+    "uncategorized": 147823.0
   },
   "pacs": [
     {
@@ -156,8 +156,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202406189649218844",

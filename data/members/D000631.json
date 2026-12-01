@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 19921.0,
     "pharma": 72500.0,
-    "finance": 263300.0,
+    "finance": 250000.0,
     "energy": 7000.0,
     "tech": 40500.0,
     "foreign_policy": 2380.0,
     "labor": 171000.0,
-    "uncategorized": 314600.0
+    "uncategorized": 327900.0
   },
   "pacs": [
     {
@@ -166,8 +166,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 4,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202307179583776145",
@@ -1026,8 +1026,8 @@
     {
       "id": "C00576975",
       "name": "LATINO LEADERS FOR EQUALITY, GROWTH, OPPORTUNITY, PROGRESSIVE ACTION & CHANGE (LLEGO-PAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 3300.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202307319584252121",
@@ -1387,7 +1387,7 @@
       "id": "C00441949",
       "name": "JSTREETPAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 2380.0,
       "transactions": 6,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410209699279368",

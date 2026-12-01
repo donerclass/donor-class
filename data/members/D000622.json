@@ -16,12 +16,12 @@
   "sector_totals": {
     "defense": 12500.0,
     "pharma": 22500.0,
-    "finance": 9000.0,
+    "finance": 6500.0,
     "energy": 0.0,
-    "tech": 21800.0,
+    "tech": 16000.0,
     "foreign_policy": 1500.0,
     "labor": 25500.0,
-    "uncategorized": 133402.0
+    "uncategorized": 141702.0
   },
   "pacs": [
     {
@@ -247,8 +247,8 @@
     {
       "id": "C00525071",
       "name": "COMMERCIAL METALS COMPANY PAC (CMC PAC)",
-      "sector": "tech",
-      "sector_name": "Big Tech & Telecom",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 3300.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202307279584065653",
@@ -447,8 +447,8 @@
     {
       "id": "C00435735",
       "name": "TELEVISAUNIVISION, INC. EMPLOYEE POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2500.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189698674197",
@@ -457,8 +457,8 @@
     {
       "id": "C00306175",
       "name": "LYONDELL CHEMICAL COMPANY PAC",
-      "sector": "tech",
-      "sector_name": "Big Tech & Telecom",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2500.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410149684954677",
@@ -608,7 +608,7 @@
       "id": "C00441949",
       "name": "JSTREETPAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 1500.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202312209599694060",

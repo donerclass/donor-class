@@ -16,12 +16,12 @@
   "sector_totals": {
     "defense": 17500.0,
     "pharma": 24500.0,
-    "finance": 73500.0,
-    "energy": 9000.0,
+    "finance": 72500.0,
+    "energy": 8000.0,
     "tech": 10500.0,
     "foreign_policy": 0.0,
     "labor": 3500.0,
-    "uncategorized": 237500.0
+    "uncategorized": 239500.0
   },
   "pacs": [
     {
@@ -1157,8 +1157,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 1000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202311209599252813",
@@ -1247,8 +1247,8 @@
     {
       "id": "C00332031",
       "name": "INDEPENDENT ELECTRICAL CONTRACTORS INC PAC (IEC PRIDE PAC)",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202401319607815533",

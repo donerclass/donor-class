@@ -16,19 +16,19 @@
   "sector_totals": {
     "defense": 1000.0,
     "pharma": 33000.0,
-    "finance": 38000.0,
+    "finance": 17000.0,
     "energy": 5000.0,
-    "tech": 5000.0,
+    "tech": 0.0,
     "foreign_policy": 16947.0,
     "labor": 207600.0,
-    "uncategorized": 426188.0
+    "uncategorized": 452188.0
   },
   "pacs": [
     {
       "id": "C00441949",
       "name": "JSTREETPAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 16947.0,
       "transactions": 24,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202312209599693951",
@@ -37,8 +37,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202303159579202937",
@@ -47,8 +47,8 @@
     {
       "id": "C00580068",
       "name": "PROGRESSIVE TURNOUT PROJECT",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 4,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202304179581029965",
@@ -597,8 +597,8 @@
     {
       "id": "C00539601",
       "name": "PINEAPPLE PAC",
-      "sector": "tech",
-      "sector_name": "Big Tech & Telecom",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 5000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202407199661332775",
@@ -1437,8 +1437,8 @@
     {
       "id": "C00118208",
       "name": "AMERICAN ROAD & TRANSPORTATION BUILDERS ASSOCIATION PAC",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189698690455",

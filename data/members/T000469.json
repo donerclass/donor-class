@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 28000.0,
     "pharma": 100000.0,
-    "finance": 39000.0,
+    "finance": 27000.0,
     "energy": 126500.0,
     "tech": 46590.0,
     "foreign_policy": 4640.0,
-    "labor": 169000.0,
-    "uncategorized": 478250.0
+    "labor": 159500.0,
+    "uncategorized": 499750.0
   },
   "pacs": [
     {
@@ -116,8 +116,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 3,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202306209582231271",
@@ -326,8 +326,8 @@
     {
       "id": "C00013961",
       "name": "SHEET METAL & AIR CONDITIONING CONTRACTORS' NATIONAL ASSOC., INC. POLITICAL ACTION COMMITTEE",
-      "sector": "labor",
-      "sector_name": "Labor Unions",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 9500.0,
       "transactions": 6,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202407149653216377",
@@ -887,7 +887,7 @@
       "id": "C00441949",
       "name": "JSTREETPAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 4640.0,
       "transactions": 12,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202310209598701546",
@@ -1776,8 +1776,8 @@
     {
       "id": "C00325332",
       "name": "AMERICAN SENIORS HOUSING ASSOCIATION (SENIORS HOUSING PAC)",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 2000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202311159599115071",

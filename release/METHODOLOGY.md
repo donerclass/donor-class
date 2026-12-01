@@ -58,7 +58,7 @@ Independent expenditures (IEs) are extracted from the same `itpas2.txt` file but
 
 Each contributing committee is classified into one of eight sectors using `sector_map.csv`. Classification is based on the committee's name, its connected organization name (from the Committee Master), and the committee's stated purpose in FEC filings.
 
-Sectors: Defense, Pharma/Health, Finance, Energy, Tech, Foreign Policy, Labor, Uncategorized.
+Sectors: Defense & Aerospace, Big Pharma & Health, Wall St & Finance, Fossil Fuels & Energy, Big Tech & Telecom, Pro-Israel & Foreign Policy PACs, Labor Unions, Uncategorized Committees.
 
 Committees not yet assigned to a named sector are classified as Uncategorized. As of this release, approximately 56% of total direct contribution dollars come from Uncategorized committees. The `uncategorized_top500.csv` file in `docs/academic/` lists the 500 largest unclassified committees by dollar volume and is provided to support community classification efforts.
 

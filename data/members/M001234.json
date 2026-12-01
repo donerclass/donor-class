@@ -15,12 +15,12 @@
   "sector_totals": {
     "defense": 0.0,
     "pharma": 49500.0,
-    "finance": 17500.0,
-    "energy": 6000.0,
+    "finance": 7500.0,
+    "energy": 0.0,
     "tech": 0.0,
     "foreign_policy": 0.0,
     "labor": 73500.0,
-    "uncategorized": 131300.0
+    "uncategorized": 147300.0
   },
   "pacs": [
     {
@@ -56,8 +56,8 @@
     {
       "id": "C00580068",
       "name": "PROGRESSIVE TURNOUT PROJECT",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 11,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202408169666399126",
@@ -136,8 +136,8 @@
     {
       "id": "C00409730",
       "name": "NEW DEMOCRAT COALITION ACTION FUND",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 6000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202406179649033931",

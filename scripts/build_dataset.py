@@ -35,7 +35,7 @@ SECTORS = {
     "finance": {"name": "Wall St & Finance", "color": "#f59e0b"},
     "energy": {"name": "Fossil Fuels & Energy", "color": "#ef4444"},
     "tech": {"name": "Big Tech & Telecom", "color": "#8b5cf6"},
-    "foreign_policy": {"name": "Pro-Israel and Foreign Policy PACs", "color": "#e11d48"},
+    "foreign_policy": {"name": "Pro-Israel & Foreign Policy PACs", "color": "#e11d48"},
     "labor": {"name": "Labor Unions", "color": "#3b82f6"},
     "uncategorized": {"name": "Uncategorized Committees", "color": "#64748b"}
 }
@@ -46,6 +46,7 @@ SECTOR_NAME_TO_KEY = {
     "Wall St & Finance": "finance",
     "Fossil Fuels & Energy": "energy",
     "Big Tech & Telecom": "tech",
+    "Pro-Israel & Foreign Policy PACs": "foreign_policy",
     "Pro-Israel and Foreign Policy PACs": "foreign_policy",
     "Labor Unions": "labor",
     "Uncategorized Committees": "uncategorized"

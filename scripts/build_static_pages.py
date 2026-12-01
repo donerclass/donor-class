@@ -17,13 +17,13 @@ MEMBERS_DIR = os.path.join(DATA_DIR, "members")
 
 SECTOR_DISPLAY = {
     "defense": "Defense & Aerospace",
-    "pharma": "Pharmaceuticals & Health Products",
-    "finance": "Finance, Insurance & Real Estate",
-    "energy": "Energy & Natural Resources",
-    "tech": "Technology & Communications",
-    "foreign_policy": "Foreign Policy & Defense Advocates",
-    "labor": "Labor Unions & Associations",
-    "uncategorized": "Uncategorized"
+    "pharma": "Big Pharma & Health",
+    "finance": "Wall St & Finance",
+    "energy": "Fossil Fuels & Energy",
+    "tech": "Big Tech & Telecom",
+    "foreign_policy": "Pro-Israel & Foreign Policy PACs",
+    "labor": "Labor Unions",
+    "uncategorized": "Uncategorized Committees"
 }
 
 STATE_NAMES = {
@@ -48,6 +48,8 @@ def slugify(text):
 def fmt_curr(val):
     try:
         val = float(val)
+        if val < 0:
+            return f"(${abs(val):,.2f})"
         return f"${val:,.2f}"
     except (ValueError, TypeError):
         return "$0.00"
@@ -172,15 +174,34 @@ def build():
 
         # Sector breakdown table
         sector_rows = ""
+        negative_footnotes = []
         for sec_id, sec_title in SECTOR_DISPLAY.items():
             amt = float(m.get(f"sector_{sec_id}", 0) or 0)
-            pct = (amt / direct_total * 100) if direct_total > 0 else 0
+            if amt < 0:
+                negative_footnotes.append(
+                    f"<li><strong>{sec_title}:</strong> Floored at $0.00 in table; net cycle figure is ({fmt_curr(abs(amt))}) due to prior-cycle PAC contribution refunds/returns recorded in FEC pas2 filings.</li>"
+                )
+                amt_display = "$0.00*"
+                pct_display = "0.0%"
+            else:
+                pct = (amt / direct_total * 100) if direct_total > 0 else 0
+                amt_display = fmt_curr(amt)
+                pct_display = f"{pct:.1f}%"
             sector_rows += f"""
             <tr>
               <td>{sec_title}</td>
-              <td class="amount">{fmt_curr(amt)}</td>
-              <td class="amount">{pct:.1f}%</td>
+              <td class="amount">{amt_display}</td>
+              <td class="amount">{pct_display}</td>
             </tr>"""
+
+        sector_footnote_html = ""
+        if negative_footnotes:
+            sector_footnote_html = (
+                '<div class="callout" style="font-size: 0.85rem;">'
+                '<strong>*Refund / Net Negative Sector Note:</strong><ul>'
+                + "".join(negative_footnotes)
+                + "</ul></div>"
+            )
 
         # PAC table
         pac_rows = ""
@@ -188,13 +209,14 @@ def build():
             cid = p.get("id", "")
             cname = p.get("name", "Unknown Committee")
             p_amt = float(p.get("amount", 0))
-            p_sec = p.get("sector_name") or SECTOR_DISPLAY.get(p.get("sector", "uncategorized"), "Uncategorized")
+            p_sec = SECTOR_DISPLAY.get(p.get("sector", "uncategorized"), p.get("sector_name") or "Uncategorized Committees")
             fec_link = f"https://www.fec.gov/data/committee/{cid}/" if cid else "#"
+            amt_str = f"{fmt_curr(p_amt)} (Refund/Return)" if p_amt < 0 else fmt_curr(p_amt)
             pac_rows += f"""
             <tr>
               <td><a href="{fec_link}" target="_blank" rel="noopener noreferrer" style="color: #38bdf8;">{cname}</a> <span style="font-size:0.8rem; color:#64748b;">({cid})</span></td>
               <td>{p_sec}</td>
-              <td class="amount">{fmt_curr(p_amt)}</td>
+              <td class="amount">{amt_str}</td>
             </tr>"""
 
         district_str = f"District {dist}" if chamber.lower() == "house" and dist != "0" else ("At-Large" if chamber.lower() == "house" else "Senate")
@@ -233,6 +255,7 @@ def build():
             {sector_rows}
           </tbody>
         </table>
+        {sector_footnote_html}
 
         <h2>Top Committee Contributors</h2>
         <table class="data-table">
@@ -457,7 +480,7 @@ def build():
     meth_dir = os.path.join(REPO_ROOT, "methodology")
     os.makedirs(meth_dir, exist_ok=True)
     with open(os.path.join(meth_dir, "index.html"), "w", encoding="utf-8") as f:
-        f.write(get_base_html("Methodology & FEC Data Pipeline | DONOR CLASS", "Official methodology, reconciliation audit details, and FEC bulk data processing pipeline for DONOR CLASS.", "https://donorclass.info/methodology/", meth_body))
+        f.write(get_base_html("Methodology & FEC Data Pipeline | DONOR CLASS", "Methodology, reconciliation audit details, and FEC bulk data processing pipeline for DONOR CLASS.", "https://donorclass.info/methodology/", meth_body))
 
     # 5. Data Index Page
     data_body = """
@@ -517,8 +540,8 @@ def build():
 
 ## What This Data Is
 - Rebuilt from official Federal Election Commission (FEC) bulk data files (pas2, cm, cn, ccl, weball24) through Dec 31, 2024.
-- Tracks direct contributions from Political Action Committees (PACs), Super PACs, leadership PACs, and party committees to candidate principal campaign committees.
-- Classifies committee contributions across 8 macro sectors: Defense & Aerospace, Pharmaceuticals & Health Products, Finance, Insurance & Real Estate, Energy & Natural Resources, Technology & Communications, Foreign Policy & Defense Advocates, Labor Unions & Associations, and Uncategorized.
+- Tracks direct contributions from Political Action Committees (PACs), leadership PACs, and party committees to candidate principal campaign committees.
+- Classifies committee contributions across 8 macro sectors: Defense & Aerospace, Big Pharma & Health, Wall St & Finance, Fossil Fuels & Energy, Big Tech & Telecom, Pro-Israel & Foreign Policy PACs, Labor Unions, and Uncategorized Committees.
 - Keeps independent expenditures (outside spending supporting and opposing) strictly separate from direct contributions.
 
 ## What This Data Is Not

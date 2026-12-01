@@ -92,6 +92,40 @@ def generate_digest():
         else:
             sent_back.append(f"- **Live homepage**: Found {len(stale_hits)} stale string hit(s): {', '.join(sorted(set(stale_hits)))}.")
 
+        # Additional copy & accuracy checks across homepage, llms.txt, and 5 random member pages
+        copy_pattern = re.compile(r"Official|7 Major|7 tracked|conduit|scanned image|\$-|advertis|sponsor")
+        home_copy_hits = copy_pattern.findall(live_results["homepage_clean"])
+        if len(home_copy_hits) == 0:
+            passed.append("- **Live homepage copy check**: 0 hits for Official/7 Major/7 tracked/conduit/scanned image/$-/advertis/sponsor.")
+        else:
+            sent_back.append(f"- **Live homepage copy check**: Found {len(home_copy_hits)} hit(s): {', '.join(sorted(set(home_copy_hits)))}.")
+
+        llms_copy_hits = re.findall(r"Official|7 Major|7 tracked|conduit|scanned image|Super PACs|\$-|advertis|sponsor", live_results["llms.txt"])
+        if len(llms_copy_hits) == 0:
+            passed.append("- **Live /llms.txt copy check**: 0 hits for banned/inaccurate terms (incl. Super PACs).")
+        else:
+            sent_back.append(f"- **Live /llms.txt copy check**: Found {len(llms_copy_hits)} hit(s): {', '.join(sorted(set(llms_copy_hits)))}.")
+
+        import random
+        members_dir = os.path.join(BASE_DIR, "members")
+        if os.path.isdir(members_dir):
+            slugs = [d for d in os.listdir(members_dir) if os.path.isdir(os.path.join(members_dir, d))]
+            sample_slugs = random.sample(slugs, min(5, len(slugs)))
+            member_hits = []
+            for sl in sample_slugs:
+                m_url = f"https://donorclass.info/members/{sl}/"
+                m_res = subprocess.run(["curl", "-sfS", "--max-time", "10", m_url], capture_output=True, text=True)
+                if m_res.returncode == 0 and m_res.stdout:
+                    hits = copy_pattern.findall(m_res.stdout)
+                    if hits:
+                        member_hits.append(f"{sl}: {sorted(set(hits))}")
+                else:
+                    member_hits.append(f"{sl}: curl error {m_res.returncode}")
+            if not member_hits:
+                passed.append(f"- **Live 5 random member pages copy check**: 0 hits across {len(sample_slugs)} pages.")
+            else:
+                sent_back.append(f"- **Live 5 random member pages copy check**: Issues in {', '.join(member_hits)}.")
+
     # 3. Build DIGEST.md content
     digest_lines = [
         "# Data Integrity Review Digest",

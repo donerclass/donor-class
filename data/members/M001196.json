@@ -16,12 +16,12 @@
   "sector_totals": {
     "defense": 91000.0,
     "pharma": 16500.0,
-    "finance": 64500.0,
+    "finance": 50500.0,
     "energy": 3000.0,
     "tech": 15000.0,
     "foreign_policy": 19605.0,
     "labor": 113500.0,
-    "uncategorized": 217873.0
+    "uncategorized": 231873.0
   },
   "pacs": [
     {
@@ -117,8 +117,8 @@
     {
       "id": "C00030718",
       "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 10000.0,
       "transactions": 4,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202308189596693038",
@@ -158,7 +158,7 @@
       "id": "C00797670",
       "name": "AIPAC PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 10000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202409209675687010",
@@ -168,7 +168,7 @@
       "id": "C00441949",
       "name": "JSTREETPAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 9605.0,
       "transactions": 24,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202312209599694030",
@@ -497,8 +497,8 @@
     {
       "id": "C00043463",
       "name": "MANUFACTURED HOUSING INSTITUTE PAC",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 4000.0,
       "transactions": 2,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202405209646166130",

@@ -15,19 +15,19 @@
   "sector_totals": {
     "defense": 2000.0,
     "pharma": 16000.0,
-    "finance": 5250.0,
-    "energy": 17000.0,
+    "finance": 0.0,
+    "energy": 0.0,
     "tech": 0.0,
     "foreign_policy": 41359.0,
     "labor": 123000.0,
-    "uncategorized": 545719.0
+    "uncategorized": 567969.0
   },
   "pacs": [
     {
       "id": "C00441949",
       "name": "JSTREETPAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 40359.0,
       "transactions": 233,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410209699279095",
@@ -46,8 +46,8 @@
     {
       "id": "C00409730",
       "name": "NEW DEMOCRAT COALITION ACTION FUND",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 16000.0,
       "transactions": 6,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202401319600783120",
@@ -246,8 +246,8 @@
     {
       "id": "C00580068",
       "name": "PROGRESSIVE TURNOUT PROJECT",
-      "sector": "finance",
-      "sector_name": "Wall St & Finance",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 5250.0,
       "transactions": 12,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410249710381295",
@@ -1656,8 +1656,8 @@
     {
       "id": "C00494112",
       "name": "BEEPAC (BUILDING ECONOMIC EMPOWERMENT PAC)",
-      "sector": "energy",
-      "sector_name": "Fossil Fuels & Energy",
+      "sector": "uncategorized",
+      "sector_name": "Uncategorized Committees",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202406209649322985",
@@ -1857,7 +1857,7 @@
       "id": "C00710848",
       "name": "DMFI PAC",
       "sector": "foreign_policy",
-      "sector_name": "Pro-Israel and Foreign Policy PACs",
+      "sector_name": "Pro-Israel & Foreign Policy PACs",
       "amount": 1000.0,
       "transactions": 1,
       "proof_link": "https://docquery.fec.gov/cgi-bin/fecimg/?202410159687812986",
