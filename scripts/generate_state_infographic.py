@@ -46,7 +46,7 @@ def make_state_badge(state_code, size=74):
 
 def fmt_amt_short(val):
     if val < 0:
-        return f"-${abs(val)/1e3:.0f}K"
+        return "$0K*"
     return f"${val/1e3:.0f}K"
 
 def generate_infographic(state_code, state_name, day_num):
@@ -162,7 +162,7 @@ def generate_infographic(state_code, state_name, day_num):
         f"• All figures derived from 703,181 itemized official FEC records (pas2).",
         f"• Zero modeled, estimated, or projected numbers anywhere on this graphic.",
         f"• Pro-Israel & Foreign Policy PAC category tracks domestic advocacy committees.",
-        f"• Check scanned FEC filing proof links for every transaction on live map."
+        f"• Check FEC committee filing links for every transaction on live map."
     ]
     
     b_y = 422

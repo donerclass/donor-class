@@ -179,7 +179,7 @@ def build():
             amt = float(m.get(f"sector_{sec_id}", 0) or 0)
             if amt < 0:
                 negative_footnotes.append(
-                    f"<li><strong>{sec_title}:</strong> Floored at $0.00 in table; net cycle figure is ({fmt_curr(abs(amt))}) due to prior-cycle PAC contribution refunds/returns recorded in FEC pas2 filings.</li>"
+                    f"<li><strong>{sec_title}:</strong> Floored at $0.00 in table; net figure is ({fmt_curr(abs(amt))}) after refunds or returns recorded in 2023-2024 FEC filings.</li>"
                 )
                 amt_display = "$0.00*"
                 pct_display = "0.0%"

@@ -554,5 +554,12 @@ def main():
     print("REBUILD COMPLETE")
     print("=" * 70)
 
+    # Automatic posted-asset drift check
+    drift_script = os.path.join(BASE_DIR, "scripts", "check_posted_drift.py")
+    if os.path.exists(drift_script):
+        import subprocess
+        print("\nRunning automatic posted-asset drift check...")
+        subprocess.run([sys.executable, drift_script], cwd=BASE_DIR)
+
 if __name__ == "__main__":
     main()
