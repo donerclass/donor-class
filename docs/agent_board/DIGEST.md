@@ -1,5 +1,5 @@
 # Data Integrity Review Digest
-**Generated:** 2026-12-02 07:00:54 PHT
+**Generated:** 2026-12-02 19:00:55 PHT
 **Agent:** Data Integrity (Scheduled automated run)
 
 ## 1. Passed
@@ -21,7 +21,7 @@
 - **Pennsylvania Preflight Gate**: Passed all 5 audit gates (Scope, FEC match, Infographic, Copy, Anonymity).
 
 ## 2. Sent Back
-- Live production content checks could not run (network unreachable): llms.txt (https://donorclass.info/llms.txt): curl exit 6 (curl: (6) Could not resolve host: donorclass.info)
+- Live production content checks could not run (network unreachable): llms.txt (https://donorclass.info/llms.txt): curl exit 22 (curl: (22) The requested URL returned error: 403)
 
 ## 3. Waiting on Owner
 - **C3**: Owner approval of final PA copy (Owner: owner, Status: done (approved 2026-11-25, post after FL window))
