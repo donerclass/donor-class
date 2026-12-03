@@ -13,9 +13,9 @@ This dataset covers the **2023–2024 FEC election cycle only** (calendar years 
 
 ---
 
-## 2. Uncategorized Committees (~56% of Direct Dollars)
+## 2. Uncategorized Committees (58.5% of Direct Dollars)
 
-Approximately **56% of total direct PAC contribution dollars** in this dataset come from committees not yet classified into a named sector. These committees appear in the `sector_uncategorized` column and are listed in `docs/academic/uncategorized_top500.csv` (top 500 by dollar volume).
+Approximately **58.5% of total direct PAC contribution dollars** in this dataset come from committees not yet classified into a named sector. These committees appear in the `sector_uncategorized` column and are listed in `docs/academic/uncategorized_top500.csv` (top 500 by dollar volume).
 
 The sector classification is a manual, ongoing effort. Users who classify additional committees and share results (with attribution) will be credited in future releases.
 

@@ -29,7 +29,7 @@
 | `sector_tech` | float | USD | Subset of `direct_contributions_total` from committees classified as Tech sector. |
 | `sector_foreign_policy` | float | USD | Subset of `direct_contributions_total` from committees classified as Foreign Policy sector. |
 | `sector_labor` | float | USD | Subset of `direct_contributions_total` from committees classified as Labor sector. |
-| `sector_uncategorized` | float | USD | Subset of `direct_contributions_total` from committees not yet assigned to any of the seven named sectors. Approximately 56% of total direct dollars fall in this category. |
+| `sector_uncategorized` | float | USD | Subset of `direct_contributions_total` from committees not yet assigned to any of the seven named sectors. Approximately 58.5% of total direct dollars fall in this category. |
 | `transaction_count` | integer | — | Number of individual itemized transaction records in `pas2` contributing to `direct_contributions_total` for this member. |
 | `data_through` | date | YYYY-MM-DD | End date of data coverage. All records use `2024-12-31`. |
 | `notes` | string | — | Freeform notes on known data quality issues or methodology exceptions for this member. Blank for most members. |
@@ -75,7 +75,7 @@ Sector totals sum to `direct_contributions_total`. They do not overlap.
 
 See `KNOWN_LIMITATIONS.md` for a full discussion. Summary:
 - 2023–2024 cycle only; no historical comparison.
-- ~56% of direct dollars are from Uncategorized committees.
+- ~58.5% of direct dollars are from Uncategorized committees.
 - 433 of 517 members match FEC summary totals within 10%; see `RECONCILIATION_AUDIT.md` for documented variances.
 - Independent expenditure totals reflect expenditures *about* the member, not contributions *to* the member. They must not be compared or summed.
 
