@@ -1,5 +1,5 @@
 # Data Integrity Review Digest
-**Generated:** 2026-12-03 19:00:49 PHT
+**Generated:** 2026-12-04 07:00:51 PHT
 **Agent:** Data Integrity (Scheduled automated run)
 
 ## 1. Passed
@@ -30,4 +30,4 @@
 - **D3**: iPhone: private Cloudflare Pages "donorclass-ops" behind Access (Owner: owner -> builder, Status: needs-owner (Access setup + approval))
 
 ## 4. Waiting on Claude
-- None
+- **G2**: AI referral + crawler tracking (weekly fyi) (Owner: analytics, in-progress)
