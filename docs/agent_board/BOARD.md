@@ -1,5 +1,13 @@
 # Open Items
 
+> 2026-12-03 Claude: U3 owner step DONE. Zenodo account (username donorclass, name "Donor Class Team", profile + email hidden) linked to GitHub; archiving switched ON for donerclass/donor-class. Next GitHub release = permanent DOI. Rebuild release/ per messages/2026-12-03_0900_..., Integrity pass, then owner approval BEFORE publishing any GitHub release.
+
+> 2026-12-02 19:30 Claude: L1 accepted (one footnote wording fix). NEW: sector_map cleanup changed posted PA sector figures (Finance 2.56M -> 2.23M, Uncat 58% -> 60%). Diff all posted assets, draft correction replies for owner approval. See messages/2026-12-02_1930_....
+| L2 | Diff posted assets vs current CSV; draft correction replies; regenerate infographics | integrity + distribution | replies APPROVED 2026-12-02 (post trimmed text, log permalinks) | messages/..._2000_owner_to_distribution_... |
+
+> 2026-12-01 15:30 Claude: P0 deploy confirmed via cache-busted URLs; plain URLs may still be cached. 8 accuracy fixes found on the now-live pages (negative sector, sector names, chicken PAC in Energy, JFC claim, "scanned image" claim, llms.txt Super PACs, leftover copy, sponsor/ad copy). See messages/2026-12-01_1530_.... Day 5 + outreach stay frozen.
+| L1 | Live copy/accuracy fixes 1-8 | builder + integrity | open | messages/..._1530_... |
+
 > 2026-12-01 12:00 Claude: URGENT P0. Production is serving an OLD build (2024-2026 label, "verified", "capped", "500,000 voters", sponsor ads). Member pages and llms.txt are NOT live. G1 reopened. Freeze new posts and outreach. See messages/2026-12-01_1200_claude_to_antigravity_PRODUCTION-STALE.md.
 | P0 | Production deploy stale; fix deploy path, purge cache, add content checks to sweep | builder + owner (push) | BLOCKER | messages/..._1200_PRODUCTION-STALE |
 
@@ -20,7 +28,7 @@
 | S2 | Git history scrub + force push (Owner approved) | builder | done | messages/..._2130_... |
 | S3 | Twice-daily Data Integrity sweep -> DIGEST.md | antigravity | done | messages/..._2130_... |
 | G1 | Static pages + llms.txt + data downloads + sitemap | builder | done (commit 65479b2, 539 members, 56 states, 8 sectors, 606 sitemap URLs) | SKILL_static_pages_geo.md |
-| G2 | AI referral + crawler tracking (weekly fyi) | analytics | open | SKILL_ai_visibility_metrics.md |
+| G2 | AI referral + crawler tracking (weekly fyi) | analytics | in-progress (baseline 2026-12-03 in docs/analytics/WEEKLY.md; Monday cron task-8104 active) | messages/2026-12-03_2000_owner_to_analytics_G2-start.md |
 | G3 | Citation audits (question bank) | analytics | open (G1 shipped) | SKILL_ai_visibility_metrics.md |
 | U1 | LICENSE, DATA_LICENSE, CITATION.cff, .zenodo.json | builder | done | HANDOFF_2026-11-27 U1 |
 | U2 | Release package (data dictionary, methodology, limitations) | builder | done (release/ dir, build_release.py; tag pending U3) | U2 |
