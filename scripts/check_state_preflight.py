@@ -58,10 +58,15 @@ PROHIBITED_WORDS = [
     "verified", "modeled", "blitz", "bought", "purchased", "corrupt", "shill", "puppet"
 ]
 
+def repo_path(path):
+    """Format a repository path for evidence safe to share."""
+    return f"./{os.path.relpath(path, BASE_DIR)}"
+
+
 def load_weball():
     weball = {}
     if not os.path.exists(WEBALL_PATH):
-        print(f"Error: {WEBALL_PATH} not found.")
+        print(f"Error: {repo_path(WEBALL_PATH)} not found.")
         sys.exit(1)
     with open(WEBALL_PATH, "r", encoding="latin1") as f:
         for line in f:
@@ -88,7 +93,7 @@ def check_state(state_code, weball, variances):
         rows = [r for r in csv.DictReader(f) if r["state"] == state_code]
 
     if not rows:
-        print(f"FAILED: No records found for state {state_code} in {CSV_PATH}")
+        print(f"FAILED: No records found for state {state_code} in {repo_path(CSV_PATH)}")
         return False
 
     actual_count = len(rows)
@@ -137,15 +142,15 @@ def check_state(state_code, weball, variances):
             print(f"    - {name} ({cid}): Rebuilt ${our:,.2f} vs FEC ${fec:,.2f} ({pct:.1f}% diff)")
         return False
     else:
-        print("  PASSED: 100% of members match within 10% or have verified documented written explanations.")
+        print("  PASSED: 100% of members match within 10% or have documented written explanations.")
 
     # 3. Check Infographic
     state_lower = state_code.lower()
     info_path = os.path.join(ASSETS_DIR, f"{state_lower}-infographic.png")
     if not os.path.exists(info_path):
-        print(f"[Gate 3: Infographic Asset] WARNING: {info_path} does not exist yet. Run scripts/generate_state_infographic.py.")
+        print(f"[Gate 3: Infographic Asset] WARNING: {repo_path(info_path)} does not exist yet. Run ./scripts/generate_state_infographic.py.")
     else:
-        print(f"[Gate 3: Infographic Asset] PASSED: {info_path} exists.")
+        print(f"[Gate 3: Infographic Asset] PASSED: {repo_path(info_path)} exists.")
 
     # 4. Check Social Copy if present
     import re
@@ -159,7 +164,7 @@ def check_state(state_code, weball, variances):
             break
 
     if social_file:
-        print(f"[Gate 4: Copy Linting] Checking {os.path.basename(social_file)}...")
+        print(f"[Gate 4: Copy Linting] Checking {repo_path(social_file)}...")
         with open(social_file, "r", encoding="utf-8") as f:
             full_text = f.read()
 
@@ -172,8 +177,15 @@ def check_state(state_code, weball, variances):
             # Skip historical correction quote blocks
             if "our launch figures were modeled estimates" in block.lower():
                 continue
+            # Allow the exact Texas launch correction; lint the rest of the post.
+            lint_text = block
+            if state_code == "TX":
+                lint_text = re.sub(
+                    r"Our launch-day Texas figures were modeled estimates\.",
+                    "", lint_text, count=1, flags=re.IGNORECASE,
+                )
             for word in PROHIBITED_WORDS:
-                if re.search(rf"\b{word}\b", block, re.IGNORECASE):
+                if re.search(rf"\b{word}\b", lint_text, re.IGNORECASE):
                     violations.append((word, block[:60]))
 
         if violations:
@@ -226,7 +238,7 @@ def check_anonymity():
                 if line and not line.startswith("#"):
                     patterns.append(re.compile(line))
     except Exception as e:
-        print(f"[Gate 5: Team Anonymity] ERROR reading pattern file: {e}")
+        print(f"[Gate 5: Team Anonymity] ERROR reading pattern file ({type(e).__name__}).")
         return False
 
     if not patterns:
@@ -254,7 +266,7 @@ def check_anonymity():
     if violations:
         print(f"[Gate 5: Team Anonymity] FAILED: {len(violations)} personal identity references found outside data/:")
         for rel, lno, l in violations[:5]:
-            print(f"  - {rel}:{lno}: {l}")
+            print(f"  - ./{rel}:{lno}")
         return False
 
     print("[Gate 5: Team Anonymity] PASSED: Zero personal names or home paths in tracked files outside data/.")

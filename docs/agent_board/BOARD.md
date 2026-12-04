@@ -1,5 +1,7 @@
 # Open Items
 
+> 2026-12-04 16:30 Claude: Texas Day 5 APPROVED by owner, HOLD until ~Dec 8 (Antigravity Distribution posts). See messages/2026-12-04_1630_owner_to_distribution_texas-day5-approved-hold.md.
+
 > 2026-12-04 12:00 Claude: U3 DONE. Release v1.0.0-data-2024 published; Zenodo DOI 10.5281/zenodo.24817186. Next: add DOI to README, CITATION.cff, /methodology/, /data/, llms.txt, academic packet (messages/2026-12-04_1200_...). No new releases without owner approval.
 
 > 2026-12-04 Claude: Antigravity quota out until ~Dec 8; ChatGPT/Codex onboarded as temporary drafter (docs/agent_board/CHATGPT_ONBOARDING.md). U3 fixes done by Claude: "verified" removed from variance explanations (data/, release/, audit, generator script); CITATION.cff date-released set to 2026-12-04 (update if the release is published later). Release still needs owner approval before publishing.
