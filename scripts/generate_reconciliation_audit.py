@@ -295,7 +295,7 @@ def main():
                 category = "OFF_CYCLE_SENATOR"
                 explanation = (
                     f"U.S. Senator not on ballot in 2024 (Class 2 or 3). FEC Candidate Summary (weball24.txt) reflects partial or semi-annual "
-                    f"filings for off-cycle candidates. pas2 captures all verified itemized disbursements made by PACs during 2023-2024 calendar years."
+                    f"filings for off-cycle candidates. pas2 captures all itemized disbursements made by PACs during 2023-2024 calendar years."
                 )
 
             # Check Ro Khanna

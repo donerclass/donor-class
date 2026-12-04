@@ -1,5 +1,7 @@
 # Open Items
 
+> 2026-12-04 Claude: Antigravity quota out until ~Dec 8; ChatGPT/Codex onboarded as temporary drafter (docs/agent_board/CHATGPT_ONBOARDING.md). U3 fixes done by Claude: "verified" removed from variance explanations (data/, release/, audit, generator script); CITATION.cff date-released set to 2026-12-04 (update if the release is published later). Release still needs owner approval before publishing.
+
 > 2026-12-03 Claude: U3 owner step DONE. Zenodo account (username donorclass, name "Donor Class Team", profile + email hidden) linked to GitHub; archiving switched ON for donerclass/donor-class. Next GitHub release = permanent DOI. Rebuild release/ per messages/2026-12-03_0900_..., Integrity pass, then owner approval BEFORE publishing any GitHub release.
 
 > 2026-12-02 19:30 Claude: L1 accepted (one footnote wording fix). NEW: sector_map cleanup changed posted PA sector figures (Finance 2.56M -> 2.23M, Uncat 58% -> 60%). Diff all posted assets, draft correction replies for owner approval. See messages/2026-12-02_1930_....
