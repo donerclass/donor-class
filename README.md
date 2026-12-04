@@ -1,88 +1,73 @@
-# DONOR CLASS — U.S. Congressional PAC & Lobby Tracker
+# DONOR CLASS: Who Funds the U.S. Congress?
 
-An interactive, multi-sector campaign finance visualization platform that maps corporate, industry, and ideological Political Action Committee (PAC) contributions across all 50 states and sitting members of the U.S. Congress.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24817185.svg)](https://doi.org/10.5281/zenodo.24817185)
+![Data](https://img.shields.io/badge/Data-FEC_bulk_files_2023--2024-0ea5e9)
+![Members](https://img.shields.io/badge/Congress-539_members-10b981)
+![License](https://img.shields.io/badge/Data-CC_BY_4.0-f59e0b)
 
-![License](https://img.shields.io/badge/Data-Official_FEC_Public_Records-0ea5e9)
-![Coverage](https://img.shields.io/badge/Congress-539_Incumbents-10b981)
-![Compliance](https://img.shields.io/badge/FECA_Compliance-Statutory_Capped_&_Disaggregated-f59e0b)
-![Stack](https://img.shields.io/badge/Architecture-100%25_Client--Side_%2F_Zero--Build-8b5cf6)
+A nonpartisan, open-source tracker of political action committee (PAC) and committee money flowing to the 539 sitting members of the 119th U.S. Congress. Built directly from official FEC bulk files, with links to the source filings.
 
----
-
-## 1. Multi-Sector Campaign Finance Transparency
-
-Rather than tracking a single lobby, **Donor Class** exposes the entire landscape of congressional influence across seven distinct economic and political sectors:
-
-1. **Defense & Aerospace:** Lockheed Martin, Raytheon Technologies, Boeing, General Dynamics, Northrop Grumman, L3Harris, BAE Systems, Huntington Ingalls.
-2. **Big Pharma & Health:** Pfizer, Eli Lilly, PhRMA, Blue Cross Blue Shield, Merck, AbbVie, Johnson & Johnson, UnitedHealth Group.
-3. **Wall St & Big Finance:** Goldman Sachs, American Bankers Association (BANKPAC), JPMorgan Chase, Citadel, Credit Union National Association (CULAC), Morgan Stanley, Blackstone.
-4. **Fossil Fuels & Energy:** Chevron, ExxonMobil, American Petroleum Institute (API), ConocoPhillips, KochPAC, NextEra Energy, Energy Transfer, Occidental.
-5. **Big Tech & Telecom:** Google/Alphabet, Meta Platforms, Amazon, Microsoft, AT&T, Comcast, Apple, Qualcomm.
-6. **Foreign Policy Advocacy PACs:** U.S. domestic committees registered with the FEC advocating on foreign policy, defense alliances, and pro-Israel diplomacy (AIPAC PAC, United Democracy Project, DMFI, J Street PAC, Republican Jewish Coalition PAC, NORPAC). *All tracked PACs are domestic American entities funded by U.S. citizens; 52 U.S.C. § 30121 prohibits foreign national contributions.*
-7. **Labor Unions:** Teamsters (DRIVE), AFL-CIO, SEIU, IBEW, AFSCME, Machinists Non-Partisan League, United Auto Workers (UAW).
-
-### Key Legal & Analytical Distinctions
-* **FECA Statutory PAC Caps Enforced:** In accordance with 52 U.S.C. § 30116(a)(2)(A), direct contributions from multicandidate PACs to candidate committees are capped at $5,000 per election ($10,000 per 2-year cycle). Individual traditional PAC contributions on the platform reflect legal reporting limits.
-* **Super PAC Independent Expenditures Disaggregated:** Independent outside spending (such as television and digital ad buys by Super PACs like United Democracy Project) is isolated and distinguished from direct candidate campaign contributions.
-* **Domestic Legal Attribution:** Pro-Israel and foreign policy committees are domestic U.S. entities registered with the Federal Election Commission; they are explicitly categorized as domestic advocacy PACs to avoid factual mischaracterization.
-* **Incumbent Roster Integrity:** Accurately reflects the 539 sitting members of the 118th/119th Congress (including Senior Senator Lindsey Graham, R-SC). Deceased or retired members who left office before 2024 (e.g. Rep. Donald McEachin, Sen. Dianne Feinstein) carry $0 in active cycle funds.
-* **100% Independent & Offline:** Zero dependencies on external servers or third-party databases. The entire dataset is bundled client-side for instant responsiveness.
+**Live site:** [donorclass.info](https://donorclass.info) | **Citable dataset:** [doi.org/10.5281/zenodo.24817185](https://doi.org/10.5281/zenodo.24817185)
 
 ---
 
-## 2. Monetization & Ad Revenue Architecture
+## What the data covers
 
-Built-in support for standard IAB advertising units and audience monetization:
+- **Cycle:** 2023-2024 FEC election cycle, filings through December 31, 2024.
+- **Sources:** FEC bulk files `pas2`, `cm`, `cn`, `ccl`, and `weball24`. File hashes and download dates are in `data/SOURCES.json`.
+- **Direct contributions:** committee contributions to a member's campaign (FEC transaction types 24K and 24Z), net of refunds.
+- **Independent spending:** outside spending supporting (24E) or opposing (24A) a member. Reported separately and never added to direct contributions. It is not money the member received.
+- **Sectors (8):** Defense & Aerospace; Big Pharma & Health; Wall St & Finance; Fossil Fuels & Energy; Big Tech & Telecom; Pro-Israel & Foreign Policy PACs; Labor Unions; Uncategorized Committees. Each classification in `data/sector_map.csv` has a documented basis. Committees without one stay Uncategorized (currently 58.5% of direct dollars).
+- **Committee-level only:** no individual donor names or records.
 
-* **Top Leaderboard (728x90 desktop / 320x50 mobile):** Prime above-the-fold placement directly below the navigation bar. Ready for Google AdSense, NitroPay, EthicalAds, or Carbon Ads.
-* **Sidebar Rectangle (300x250):** High-engagement slot embedded within the State Delegation Inspector panel.
-* **Pro Tier & CSV Data Export:** Built-in 1-click CSV generator allows journalists, researchers, and political analysts to export clean, filtered PAC datasets with disaggregated direct PAC, Super PAC, and conduit earmarks.
+## How accurate it is
 
----
+- **433 of 517** members match the FEC's own candidate summary within 10%.
+- Every larger difference has a written explanation in `data/documented_variances.json` and the [reconciliation audit](docs/RECONCILIATION_AUDIT_2024.md).
+- Every member page links to the FEC committee filings behind its numbers.
+- Corrections are posted publicly when figures change.
 
-## 3. Project Structure
+## How to cite
+
+> Donor Class Team. (2026). *DONOR CLASS: Committee-to-Candidate Contributions to the 119th Congress, 2023-2024 FEC Cycle* (Version 1.0.0-data-2024) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24817186
+
+To always cite the latest version, use the concept DOI: https://doi.org/10.5281/zenodo.24817185. See also `CITATION.cff`.
+
+## Data downloads
+
+- `release/`: the versioned dataset archived on Zenodo, with data dictionary, methodology, known limitations, and reconciliation audit
+- `data/donor-dataset.csv`: member-level dataset
+- `data/sector_map.csv`: committee-to-sector classifications with basis
+- Site downloads: [donorclass.info/data/](https://donorclass.info/data/)
+
+## Repository layout
 
 ```text
-donor-class-tracker/
-├── index.html                   # Semantic HTML5 app with native <dialog> modals and ad slots
-├── styles.css                   # Responsive dark-theme styling, CSS variables, 7-sector color system
-├── app.js                       # Interactive map engine, multi-sector aggregations, pan/zoom, CSV export
-├── data/
-│   └── donor-dataset.js         # Pre-bundled Congress dataset (539 incumbents, 7 sectors, 51 SVG paths)
-└── scripts/
-    └── generate_donor_dataset.py # Automated FEC bulk ingestion & sector mapping pipeline
+index.html, app.js, styles.css   Interactive map and explorer (static, client-side)
+members/, states/, sectors/      Static HTML pages, one per member, state, and sector
+data/                            Dataset, sector map, documented variances, sources
+release/                         Versioned dataset package (archived on Zenodo)
+scripts/                         Data pipeline and checks
+docs/                            Methodology, reconciliation audit, rules, agent board
+archive/                         Retired modeled-data generator (not used; kept for transparency)
 ```
 
----
+## Rebuilding from source
 
-## 4. Quick Start
-
-### Run Locally (Zero Build or Dependencies Required)
 ```bash
-cd donor-class-tracker
-python3 -m http.server 8080
+python3 scripts/fetch_fec_bulk.py        # download FEC bulk files, record hashes
+python3 scripts/build_dataset.py         # parse, de-duplicate, classify, aggregate
+python3 scripts/validate_rebuild.py      # reconcile against the FEC candidate summary
+python3 scripts/build_static_pages.py    # generate member, state, and sector pages
+python3 scripts/build_release.py         # assemble the release/ package
 ```
-Open **`http://localhost:8080`** in any web browser.
 
-### Deploying for Free
+Run locally: `python3 -m http.server 8080`, then open `http://localhost:8080`.
 
-This project is 100% static and can be deployed in under 60 seconds with zero server cost:
+## History
 
-1. **Cloudflare Pages / Netlify Drop:** Drag and drop the `donor-class-tracker` folder directly into the web dashboard.
-2. **GitHub Pages:**
-   ```bash
-   git add .
-   git commit -m "feat: complete FEC statutory compliance and data audit"
-   git push origin main
-   ```
-   Under **Settings $\rightarrow$ Pages**, enable GitHub Pages from `main` branch.
+Launch figures (November 2026) were modeled estimates, not FEC records. They were withdrawn and every number was rebuilt from FEC bulk data. The old generator is archived in `archive/` and is not part of the build.
 
----
+## License
 
-## 5. Updating the Dataset
-
-To re-aggregate contributions or adjust PAC sector assignments, run:
-```bash
-python3 scripts/generate_donor_dataset.py
-```
-This updates `data/donor-dataset.js` instantly.
+Code: MIT (`LICENSE`). Data and derived classifications: CC BY 4.0 (`DATA_LICENSE.md`), attribution "Donor Class Team, donorclass.info". Underlying FEC records are public U.S. government data.
