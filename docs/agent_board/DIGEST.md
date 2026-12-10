@@ -1,8 +1,10 @@
 # Data Integrity Review Digest
-**Generated:** 2026-12-04 07:00:51 PHT
+**Generated:** 2026-12-10 19:00:28 PHT
 **Agent:** Data Integrity (Scheduled automated run)
 
 ## 1. Passed
+- **C26-1**: Parameterize pipeline by cycle; 2024 output byte-identical (Status: done (local draft; 2024 cmp passed))
+- **C26-2**: Fetch + build 2026 into data/cycle2026/ (Status: done (local draft only))
 - **A1-A6**: Remove "capped"/§30116, "Official FEC", fix 7-sector labels; regenerate FL Sankey (Status: done)
 - **B**: Merge Rule 8 (voice and snark) into 50_STATES_STANDING_RULES.md (Status: done)
 - **B-1v1**: Update 1v1 share text (owner's call) (Status: done)
