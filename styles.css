@@ -922,11 +922,41 @@ ins.adsbygoogle[data-ad-status="filled"] ~ .ad-sponsor-inner-vertical {
 .map-viewport {
   position: relative;
   width: 100%;
-  aspect-ratio: 960 / 600;
+  aspect-ratio: 960 / 650;
   background-color: rgba(9, 10, 15, 0.7);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
   overflow: hidden;
+  touch-action: manipulation;
+}
+
+.map-inset-box {
+  fill: rgba(15, 23, 42, 0.85);
+  stroke: #334155;
+  stroke-width: 1.5px;
+  cursor: pointer;
+  transition: stroke 0.15s ease, fill 0.15s ease;
+  touch-action: manipulation;
+}
+
+.map-inset-group:hover .map-inset-box {
+  stroke: #38bdf8;
+  fill: rgba(20, 32, 54, 0.92);
+}
+
+.map-inset-box.selected {
+  stroke: #38bdf8;
+  stroke-width: 2.25px;
+  fill: rgba(20, 36, 62, 0.95);
+}
+
+.map-inset-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  fill: #94a3b8;
+  pointer-events: none;
 }
 
 .svg-map {
@@ -2577,6 +2607,117 @@ html, body {
 
 .faq-question::-webkit-details-marker {
   display: none;
+}
+
+/* ==========================================================================
+   MOB-1: Mobile-First Phone Optimization (375-430px viewports, >=44px targets)
+   ========================================================================== */
+@media (max-width: 640px) {
+  html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .maintenance-notice-bar {
+    padding: 8px 12px !important;
+    font-size: 0.76rem !important;
+    line-height: 1.38 !important;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.55rem;
+    padding: 0.65rem 0.85rem;
+  }
+
+  .header-actions {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    overflow: visible;
+  }
+
+  .header-actions .btn,
+  .theme-icon-btn {
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.8rem;
+  }
+
+  .sector-pill {
+    min-height: 44px;
+    padding: 0.5rem 0.85rem;
+    touch-action: manipulation;
+  }
+
+  .scoreboard-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.55rem !important;
+    padding: 0.65rem 0.85rem !important;
+  }
+
+  .stat-card {
+    padding: 0.65rem 0.75rem !important;
+    min-width: 0;
+  }
+
+  .stat-value {
+    font-size: 1.25rem !important;
+    overflow-wrap: break-word;
+  }
+
+  .mobile-state-picker-row {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  .mobile-picker-inner {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0.4rem !important;
+    padding: 0.65rem !important;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .mobile-state-select {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 44px !important;
+    font-size: 0.9rem !important;
+    box-sizing: border-box;
+  }
+
+  .metric-selector,
+  .party-toggle-group {
+    flex-wrap: wrap !important;
+    width: 100%;
+  }
+
+  .metric-btn,
+  .party-btn {
+    min-height: 44px;
+    flex: 1 1 auto;
+    padding: 0.45rem 0.6rem;
+    touch-action: manipulation;
+  }
+
+  .nav-btn {
+    width: 44px;
+    height: 44px;
+    font-size: 1.15rem;
+    touch-action: manipulation;
+  }
+
+  .chip-btn {
+    min-height: 44px;
+    padding: 0.4rem 0.65rem;
+    touch-action: manipulation;
+  }
 }
 
 .faq-question::after {

@@ -287,13 +287,58 @@
   };
 
   // Render SVG Map
+  const MAP_INSETS = {
+    AK: {
+      box: { x: 10, y: 456, width: 168, height: 182 },
+      label: "ALASKA (AK)",
+      transform: "translate(-10.7, 231.9) scale(0.76)"
+    },
+    HI: {
+      box: { x: 188, y: 518, width: 140, height: 120 },
+      label: "HAWAII (HI)",
+      transform: "translate(-12.3, 65.7) scale(0.95)"
+    }
+  };
+
   const renderMap = (stateAggs) => {
+    const insetsGroup = document.getElementById("insets-group");
     const statesGroup = document.getElementById("states-group");
     const labelsGroup = document.getElementById("labels-group");
     if (!statesGroup || !labelsGroup) return;
 
+    if (insetsGroup) insetsGroup.innerHTML = "";
     statesGroup.innerHTML = "";
     labelsGroup.innerHTML = "";
+
+    // Render framed inset boxes for Alaska and Hawaii (clear of CA/AZ/TX, touch-friendly)
+    if (insetsGroup) {
+      Object.entries(MAP_INSETS).forEach(([code, cfg]) => {
+        const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+        g.setAttribute("class", `map-inset-group ${state.selectedState === code ? "selected" : ""}`);
+        g.setAttribute("data-state", code);
+        g.setAttribute("role", "button");
+        g.setAttribute("aria-label", `Select ${STATE_NAMES[code] || code}`);
+
+        const rect = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+        rect.setAttribute("x", cfg.box.x);
+        rect.setAttribute("y", cfg.box.y);
+        rect.setAttribute("width", cfg.box.width);
+        rect.setAttribute("height", cfg.box.height);
+        rect.setAttribute("rx", "8");
+        rect.setAttribute("class", `map-inset-box ${state.selectedState === code ? "selected" : ""}`);
+        g.appendChild(rect);
+
+        const lbl = document.createElementNS("http://www.w3.org/2000/svg", "text");
+        lbl.setAttribute("x", cfg.box.x + 12);
+        lbl.setAttribute("y", cfg.box.y + 20);
+        lbl.setAttribute("class", "map-inset-label");
+        lbl.textContent = cfg.label;
+        g.appendChild(lbl);
+
+        g.addEventListener("click", () => selectState(code, true));
+        insetsGroup.appendChild(g);
+      });
+    }
 
     Object.entries(US_PATHS).forEach(([code, pathData]) => {
       const stateData = stateAggs[code];
@@ -305,6 +350,9 @@
       path.setAttribute("class", `state-path ${state.selectedState === code ? "selected" : ""}`);
       path.setAttribute("fill", fill);
       path.setAttribute("data-state", code);
+      if (MAP_INSETS[code]) {
+        path.setAttribute("transform", MAP_INSETS[code].transform);
+      }
 
       // Tooltip title
       const amtStr = stateData ? formatMoneyFull(stateData.totalAmount) : "$0";
@@ -317,9 +365,9 @@
 
       statesGroup.appendChild(path);
 
-      // Add State Centroid Label (if not small east coast state)
+      // Add State Centroid Label (skip small east coast states, DC, and inset-labeled AK/HI)
       const centroid = CENTROIDS[code];
-      if (centroid && !SMALL_STATES.includes(code) && code !== "DC") {
+      if (centroid && !SMALL_STATES.includes(code) && code !== "DC" && !MAP_INSETS[code]) {
         const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
         text.setAttribute("x", centroid[0]);
         text.setAttribute("y", centroid[1] + 4);
