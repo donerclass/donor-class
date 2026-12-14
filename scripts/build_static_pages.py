@@ -356,17 +356,29 @@ def build():
         </div>
         """
 
+        if is_incomplete:
+            page_desc = (
+                f"Campaign finance for {name} ({party}-{state}). Direct PAC total incomplete: "
+                "FEC bulk data does not link this member to their campaign committee. See the FEC committee page."
+            )
+            ld_desc = page_desc
+        elif is_no_2024:
+            page_desc = f"Campaign finance for {name} ({party}-{state}). No 2023-2024 cycle FEC record."
+            ld_desc = page_desc
+        else:
+            page_desc = f"Explore {fmt_curr(direct_total)} in PAC contributions to {name} ({party}-{state}). Detailed breakdown across Defense, Pharma, Finance, Energy, Tech, Foreign Policy, Labor, and Uncategorized."
+            ld_desc = f"{name} ({party}-{state}) received {fmt_curr(direct_total)} in direct PAC contributions during the 2023-2024 FEC cycle."
+
         json_ld = {
             "@context": "https://schema.org",
             "@type": "Person",
             "name": name,
             "jobTitle": f"U.S. {chamber} Member",
             "affiliation": {"@type": "Organization", "name": f"U.S. {chamber}"},
-            "description": f"{name} ({party}-{state}) received {fmt_curr(direct_total)} in direct PAC contributions during the 2023-2024 FEC cycle."
+            "description": ld_desc
         }
 
         page_title = f"{name} ({party}-{state}) Campaign Finance & PAC Donors | DONOR CLASS"
-        page_desc = f"Explore {fmt_curr(direct_total)} in PAC contributions to {name} ({party}-{state}). Detailed breakdown across Defense, Pharma, Finance, Energy, Tech, Foreign Policy, Labor, and Uncategorized."
         canon = f"https://donorclass.info/members/{slug}/"
 
         out_dir = os.path.join(REPO_ROOT, "members", slug)
