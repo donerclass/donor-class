@@ -300,6 +300,18 @@
     }
   };
 
+  // Interim site-only caveats (Step 1 of 2026-12-14_0900 plan; no data/DOI changes)
+  const INCOMPLETE_LINK_MEMBERS = {
+    S001224: { cid: "C00791293", url: "https://www.fec.gov/data/committee/C00791293/?cycle=2024" },
+    I000058: { cid: "C00792283", url: "https://www.fec.gov/data/committee/C00792283/?cycle=2024" },
+    M001239: { cid: "C00856831", url: "https://www.fec.gov/data/committee/C00856831/?cycle=2024" }
+  };
+  const INCOMPLETE_CAVEAT_TEXT = "Incomplete: the FEC's bulk data does not link this member to their campaign committee. See the FEC committee page.";
+  const NO_2024_RECORD_MEMBERS = {
+    M001245: "No 2023-2024 cycle FEC record."
+  };
+  const isExcludedFromRankings = (c) => Boolean(c && (INCOMPLETE_LINK_MEMBERS[c.id] || NO_2024_RECORD_MEMBERS[c.id]));
+
   const renderMap = (stateAggs) => {
     const insetsGroup = document.getElementById("insets-group");
     const statesGroup = document.getElementById("states-group");
@@ -406,6 +418,7 @@
 
     ALL_CANDIDATES.forEach(c => {
       if (c.status !== "Incumbent") return; // Active Sitting 118th/119th Congress only
+      if (NO_2024_RECORD_MEMBERS[c.id]) return; // Exclude members with no 2023-2024 cycle FEC record
       if (state.filterParty !== "all" && c.party !== state.filterParty) return;
       const amt = getCandidateSectorAmount(c, state.activeSector);
       grandTotal += amt;
@@ -435,9 +448,9 @@
       document.getElementById("stat-top-state-amount").textContent = "$0 total";
     }
 
-    // Top Individual Recipient
+    // Top Individual Recipient (exclude incomplete / no-2024-record members from rankings)
     const sortedCandidates = [...ALL_CANDIDATES]
-      .filter(c => c.status === "Incumbent" && (state.filterParty === "all" || c.party === state.filterParty))
+      .filter(c => c.status === "Incumbent" && !isExcludedFromRankings(c) && (state.filterParty === "all" || c.party === state.filterParty))
       .sort((a, b) => getCandidateSectorAmount(b, state.activeSector) - getCandidateSectorAmount(a, state.activeSector));
     
     const topCand = sortedCandidates[0];
@@ -772,6 +785,17 @@
     const maxReference = candidate.chamber === "Senate" ? 250000 : 120000;
     const barPct = Math.min(100, Math.round((sectorAmt / maxReference) * 100));
 
+    const incMeta = INCOMPLETE_LINK_MEMBERS[candidate.id];
+    const no24Text = NO_2024_RECORD_MEMBERS[candidate.id];
+    const amtHtml = incMeta
+      ? `<div class="financial-amount" style="font-size: 0.85rem; color: #f59e0b;">Incomplete</div>
+         <div class="financial-sub">FEC bulk link missing</div>`
+      : no24Text
+        ? `<div class="financial-amount" style="font-size: 0.8rem; color: var(--text-muted);">No 2023-2024 record</div>
+           <div class="financial-sub">Excluded from 2024 count</div>`
+        : `<div class="financial-amount">${formatMoney(sectorAmt)}</div>
+           <div class="financial-sub">${candidate.has_jfc ? "Campaign & JFC PACs" : (activeSectorKey === "all" ? "in Total PACs" : "in " + SECTORS[activeSectorKey].name)}</div>`;
+
     row.innerHTML = `
       <img class="member-avatar" src="${candidate.photoUrl || ''}" alt="${candidate.displayName}" loading="lazy" onerror="this.src='https://unitedstates.github.io/images/congress/450x550/${candidate.fecCandidateId || 'placeholder'}.jpg';">
       <div>
@@ -781,12 +805,11 @@
           <span>${candidate.state} • ${officeStr}</span>
         </div>
         <div class="sector-mini-bar">
-          <div class="sector-mini-fill" style="width: ${barPct}%;"></div>
+          <div class="sector-mini-fill" style="width: ${incMeta || no24Text ? 0 : barPct}%;"></div>
         </div>
       </div>
       <div class="member-financials">
-        <div class="financial-amount">${formatMoney(sectorAmt)}</div>
-        <div class="financial-sub">${candidate.has_jfc ? "Campaign & JFC PACs" : (activeSectorKey === "all" ? "in Total PACs" : "in " + SECTORS[activeSectorKey].name)}</div>
+        ${amtHtml}
       </div>
     `;
 
@@ -1015,6 +1038,15 @@
       const officeStr = c.chamber === "Senate" ? "Senate" : `District ${c.district || "AL"}`;
       const sectorAmt = getCandidateSectorAmount(c, activeSectorKey);
 
+      const incMeta = INCOMPLETE_LINK_MEMBERS[c.id];
+      const no24Text = NO_2024_RECORD_MEMBERS[c.id];
+      const cardAmtStr = incMeta ? "Incomplete" : (no24Text ? "No 2024 record" : formatMoney(sectorAmt));
+      const cardSubStr = incMeta
+        ? "FEC bulk link missing"
+        : no24Text
+          ? "No 2023-2024 FEC record"
+          : (c.has_jfc ? "Campaign & JFC PACs" : (activeSectorKey === "all" ? "Total PAC $" : SECTORS[activeSectorKey].name));
+
       card.innerHTML = `
         <div>
           <div class="card-top">
@@ -1028,8 +1060,8 @@
             </div>
           </div>
           <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 0.5rem;">
-            <span style="font-size: 0.72rem; font-family: var(--font-mono); color: var(--text-muted); text-transform: uppercase;">${c.has_jfc ? "Campaign & JFC PACs" : (activeSectorKey === "all" ? "Total PAC $" : SECTORS[activeSectorKey].name)}</span>
-            <span style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; color: var(--accent-active);">${formatMoney(sectorAmt)}</span>
+            <span style="font-size: 0.72rem; font-family: var(--font-mono); color: var(--text-muted); text-transform: uppercase;">${cardSubStr}</span>
+            <span style="font-family: var(--font-display); font-size: ${incMeta || no24Text ? '0.95rem' : '1.25rem'}; font-weight: 700; color: ${incMeta ? '#f59e0b' : 'var(--accent-active)'};">${cardAmtStr}</span>
           </div>
           ${c.has_jfc ? `<div style="font-size: 0.68rem; color: var(--text-muted); font-style: italic; margin-top: 0.15rem;">(Direct campaign: ${formatMoney(c.jfc_direct_fec)})</div>` : ''}
         </div>
@@ -1075,7 +1107,23 @@
     partyBadge.className = `badge-party ${candidate.party === "Democrat" ? "badge-dem" : candidate.party === "Republican" ? "badge-rep" : "badge-ind"}`;
 
     let breakdownHtml = "";
-    if (candidate.has_jfc) {
+    if (INCOMPLETE_LINK_MEMBERS[candidate.id]) {
+      const inc = INCOMPLETE_LINK_MEMBERS[candidate.id];
+      breakdownHtml = `
+        <div style="font-size: 0.9rem; font-weight: 700; color: #f59e0b; margin-bottom: 0.25rem;">
+          Incomplete (2023-2024 Direct PAC Total)
+        </div>
+        <div style="font-size: 0.8rem; font-weight: normal; color: var(--text-primary); background: rgba(245,158,11,0.12); border-left: 3px solid #f59e0b; padding: 0.45rem 0.6rem; border-radius: 4px; margin-top: 0.25rem;">
+          ${INCOMPLETE_CAVEAT_TEXT} <a href="${inc.url}" target="_blank" rel="noopener noreferrer" style="color: #38bdf8; text-decoration: underline;">FEC Committee ${inc.cid}</a>
+        </div>
+      `;
+    } else if (NO_2024_RECORD_MEMBERS[candidate.id]) {
+      breakdownHtml = `
+        <div style="font-size: 0.9rem; font-weight: 700; color: var(--text-muted);">
+          ${NO_2024_RECORD_MEMBERS[candidate.id]}
+        </div>
+      `;
+    } else if (candidate.has_jfc) {
       breakdownHtml = `
         <div style="font-size: 0.95rem; font-weight: 700; color: var(--accent-active); margin-bottom: 0.25rem;">
           ${candidate.jfc_label}: ${formatMoneyFull(candidate.totalPacAmount)}

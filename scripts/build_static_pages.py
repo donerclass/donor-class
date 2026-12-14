@@ -41,6 +41,27 @@ STATE_NAMES = {
     "PR": "Puerto Rico", "VI": "Virgin Islands"
 }
 
+# Interim site-only caveats (Step 1 of 2026-12-14_0900 plan; no CSV/JSON/DOI changes)
+INCOMPLETE_LINK_MEMBERS = {
+    "S001224": {
+        "committee_id": "C00791293",
+        "fec_url": "https://www.fec.gov/data/committee/C00791293/?cycle=2024",
+    },
+    "I000058": {
+        "committee_id": "C00792283",
+        "fec_url": "https://www.fec.gov/data/committee/C00792283/?cycle=2024",
+    },
+    "M001239": {
+        "committee_id": "C00856831",
+        "fec_url": "https://www.fec.gov/data/committee/C00856831/?cycle=2024",
+    },
+}
+INCOMPLETE_CAVEAT_TEXT = "Incomplete: the FEC's bulk data does not link this member to their campaign committee. See the FEC committee page."
+
+NO_2024_RECORD_MEMBERS = {
+    "M001245": "No 2023-2024 cycle FEC record.",
+}
+
 def slugify(text):
     text = re.sub(r'[^a-zA-Z0-9\s-]', '', text).strip().lower()
     return re.sub(r'[\s-]+', '-', text)
@@ -188,9 +209,27 @@ def build():
         pacs.sort(key=lambda x: abs(float(x.get("amount", 0))), reverse=True)
         top_pacs = pacs[:25]
 
-        # Variance check
+        # Interim caveat checks (Step 1: unlinked committees & no 2024-cycle record)
+        is_incomplete = bid in INCOMPLETE_LINK_MEMBERS
+        is_no_2024 = bid in NO_2024_RECORD_MEMBERS
+
+        # Variance / Caveat callout
         variance_html = ""
-        if bid in variances:
+        if is_incomplete:
+            inc = INCOMPLETE_LINK_MEMBERS[bid]
+            variance_html = f"""
+            <div class="callout variance">
+              <strong>Data Coverage Note:</strong> {INCOMPLETE_CAVEAT_TEXT}
+              <a href="{inc['fec_url']}" target="_blank" rel="noopener noreferrer" style="color: #38bdf8; font-weight: 600;">FEC Committee {inc['committee_id']} (2024 cycle) &rarr;</a>
+            </div>
+            """
+        elif is_no_2024:
+            variance_html = f"""
+            <div class="callout">
+              <strong>Data Coverage Note:</strong> {NO_2024_RECORD_MEMBERS[bid]}
+            </div>
+            """
+        elif bid in variances:
             v_info = variances[bid]
             variance_html = f"""
             <div class="callout variance">
@@ -204,17 +243,21 @@ def build():
         sector_rows = ""
         negative_footnotes = []
         for sec_id, sec_title in SECTOR_DISPLAY.items():
-            amt = float(m.get(f"sector_{sec_id}", 0) or 0)
-            if amt < 0:
-                negative_footnotes.append(
-                    f"<li><strong>{sec_title}:</strong> Floored at $0.00 in table; net figure is ({fmt_curr(abs(amt))}) after refunds or returns recorded in 2023-2024 FEC filings.</li>"
-                )
-                amt_display = "$0.00*"
-                pct_display = "0.0%"
+            if is_incomplete or is_no_2024:
+                amt_display = "&mdash;"
+                pct_display = "&mdash;"
             else:
-                pct = (amt / direct_total * 100) if direct_total > 0 else 0
-                amt_display = fmt_curr(amt)
-                pct_display = f"{pct:.1f}%"
+                amt = float(m.get(f"sector_{sec_id}", 0) or 0)
+                if amt < 0:
+                    negative_footnotes.append(
+                        f"<li><strong>{sec_title}:</strong> Floored at $0.00 in table; net figure is ({fmt_curr(abs(amt))}) after refunds or returns recorded in 2023-2024 FEC filings.</li>"
+                    )
+                    amt_display = "$0.00*"
+                    pct_display = "0.0%"
+                else:
+                    pct = (amt / direct_total * 100) if direct_total > 0 else 0
+                    amt_display = fmt_curr(amt)
+                    pct_display = f"{pct:.1f}%"
             sector_rows += f"""
             <tr>
               <td>{sec_title}</td>
@@ -249,6 +292,13 @@ def build():
 
         district_str = f"District {dist}" if chamber.lower() == "house" and dist != "0" else ("At-Large" if chamber.lower() == "house" else "Senate")
 
+        if is_incomplete:
+            direct_summary_display = f'Incomplete: <a href="{INCOMPLETE_LINK_MEMBERS[bid]["fec_url"]}" target="_blank" rel="noopener noreferrer" style="color: #38bdf8;">FEC committee page</a>'
+        elif is_no_2024:
+            direct_summary_display = NO_2024_RECORD_MEMBERS[bid]
+        else:
+            direct_summary_display = f"<strong>{fmt_curr(direct_total)}</strong>"
+
         body = f"""
         <h1>{name}</h1>
         <div>
@@ -268,7 +318,7 @@ def build():
             <tr><th>Metric</th><th class="amount">Amount</th></tr>
           </thead>
           <tbody>
-            <tr><td><strong>Direct PAC Contributions Total</strong></td><td class="amount"><strong>{fmt_curr(direct_total)}</strong></td></tr>
+            <tr><td><strong>Direct PAC Contributions Total</strong></td><td class="amount">{direct_summary_display}</td></tr>
             <tr><td>Outside Independent Spending Supporting</td><td class="amount">{fmt_curr(ie_sup)}</td></tr>
             <tr><td>Outside Independent Spending Opposing</td><td class="amount">{fmt_curr(ie_opp)}</td></tr>
           </tbody>
@@ -355,23 +405,63 @@ def build():
               <td class="amount">{pct:.1f}%</td>
             </tr>"""
 
-        # Delegation table
+        # Delegation table (ranked members first; incomplete / no-2024-record members excluded from rankings at bottom)
+        ranked_members = [
+            x for x in m_list
+            if x["bioguide_id"] not in INCOMPLETE_LINK_MEMBERS and x["bioguide_id"] not in NO_2024_RECORD_MEMBERS
+        ]
+        unranked_members = [
+            x for x in m_list
+            if x["bioguide_id"] in INCOMPLETE_LINK_MEMBERS or x["bioguide_id"] in NO_2024_RECORD_MEMBERS
+        ]
+        ordered_members = sorted(
+            ranked_members,
+            key=lambda x: float(x.get("direct_contributions_total", 0) or 0),
+            reverse=True,
+        ) + unranked_members
+
+        state_caveat_notes = []
         del_rows = ""
-        for m in sorted(m_list, key=lambda x: float(x.get("direct_contributions_total", 0) or 0), reverse=True):
+        for m in ordered_members:
             bid = m["bioguide_id"]
             slug = f"{bid}-{slugify(m['name'])}"
             d_total = float(m.get("direct_contributions_total", 0) or 0)
+            if bid in INCOMPLETE_LINK_MEMBERS:
+                inc = INCOMPLETE_LINK_MEMBERS[bid]
+                amt_cell = (
+                    f'Incomplete: the FEC\'s bulk data does not link this member to their campaign committee. '
+                    f'<a href="{inc["fec_url"]}" target="_blank" rel="noopener noreferrer" style="color: #38bdf8;">See the FEC committee page</a>.'
+                )
+                state_caveat_notes.append(
+                    f'<strong>{m["name"]}</strong> (excluded from rankings): {INCOMPLETE_CAVEAT_TEXT} '
+                    f'<a href="{inc["fec_url"]}" target="_blank" rel="noopener noreferrer" style="color: #38bdf8;">FEC Committee {inc["committee_id"]}</a>.'
+                )
+            elif bid in NO_2024_RECORD_MEMBERS:
+                amt_cell = NO_2024_RECORD_MEMBERS[bid]
+                state_caveat_notes.append(
+                    f'<strong>{m["name"]}</strong>: {NO_2024_RECORD_MEMBERS[bid]} Excluded from the 2023-2024 cycle count and rankings.'
+                )
+            else:
+                amt_cell = fmt_curr(d_total)
             del_rows += f"""
             <tr>
               <td data-label="Member"><a href="/members/{slug}/" style="color: #38bdf8; font-weight: 500;">{m['name']}</a></td>
               <td data-label="Chamber">{m['chamber']}</td>
               <td data-label="Party">{m['party']}</td>
-              <td data-label="Direct PAC Total" class="amount">{fmt_curr(d_total)}</td>
+              <td data-label="Direct PAC Total" class="amount">{amt_cell}</td>
             </tr>"""
+
+        state_caveat_html = ""
+        if state_caveat_notes:
+            state_caveat_html = (
+                '\n\n        <div class="callout variance"><strong>Data Coverage Note:</strong><ul>'
+                + "".join(f"<li>{n}</li>" for n in state_caveat_notes)
+                + "</ul></div>"
+            )
 
         body = f"""
         <h1>{st_name} Congressional Delegation Campaign Finance</h1>
-        <p>FEC 2023-2024 cycle data through Dec 31, 2024. Built directly from official FEC bulk files, with links to the source filings.</p>
+        <p>FEC 2023-2024 cycle data through Dec 31, 2024. Built directly from official FEC bulk files, with links to the source filings.</p>{state_caveat_html}
 
         <h2>Delegation PAC Funding Totals</h2>
         <div class="table-wrap">
@@ -416,8 +506,12 @@ def build():
         </div>
         """
 
+        covered_count = sum(1 for x in m_list if x["bioguide_id"] not in NO_2024_RECORD_MEMBERS)
         page_title = f"{st_name} Congressional PAC Contributions & Campaign Finance | DONOR CLASS"
-        page_desc = f"Track {fmt_curr(total_direct)} in PAC and committee contributions across all {len(m_list)} members of the {st_name} congressional delegation."
+        if covered_count < len(m_list):
+            page_desc = f"Track {fmt_curr(total_direct)} in PAC and committee contributions across {covered_count} members of the {st_name} congressional delegation with 2023-2024 cycle FEC records."
+        else:
+            page_desc = f"Track {fmt_curr(total_direct)} in PAC and committee contributions across all {len(m_list)} members of the {st_name} congressional delegation."
         canon = f"https://donorclass.info/states/{st_slug}/"
 
         out_dir = os.path.join(REPO_ROOT, "states", st_slug)
